@@ -1,0 +1,2546 @@
+#abgabe.csv
+#Florian
+#Eder
+#12419990
+group,number,duration,size
+Maximumsuche,1,20900,0
+Maximumsuche,2,5200,1
+Maximumsuche,3,3601,2
+Maximumsuche,4,199,3
+Maximumsuche,5,100,4
+Maximumsuche,6,100,5
+Maximumsuche,7,100,6
+Maximumsuche,8,100,7
+Maximumsuche,9,200,8
+Maximumsuche,10,100,9
+Maximumsuche,11,200,10
+Maximumsuche,12,100,11
+Maximumsuche,13,300,12
+Maximumsuche,14,100,13
+Maximumsuche,15,200,14
+Maximumsuche,16,200,15
+Maximumsuche,17,200,16
+Maximumsuche,18,200,17
+Maximumsuche,19,200,18
+Maximumsuche,20,200,19
+Maximumsuche,21,300,20
+Maximumsuche,22,400,21
+Maximumsuche,23,200,22
+Maximumsuche,24,300,23
+Maximumsuche,25,600,24
+Maximumsuche,26,200,25
+Maximumsuche,27,300,26
+Maximumsuche,28,300,27
+Maximumsuche,29,5900,28
+Maximumsuche,30,300,29
+Maximumsuche,31,300,30
+Maximumsuche,32,300,31
+Maximumsuche,33,300,32
+Maximumsuche,34,300,33
+Maximumsuche,35,300,34
+Maximumsuche,36,400,35
+Maximumsuche,37,301,36
+Maximumsuche,38,300,37
+Maximumsuche,39,300,38
+Maximumsuche,40,300,39
+Maximumsuche,41,400,40
+Maximumsuche,42,400,41
+Maximumsuche,43,400,42
+Maximumsuche,44,400,43
+Maximumsuche,45,400,44
+Maximumsuche,46,400,45
+Maximumsuche,47,399,46
+Maximumsuche,48,400,47
+Maximumsuche,49,401,48
+Maximumsuche,50,400,49
+Maximumsuche,51,500,50
+Maximumsuche,52,500,51
+Maximumsuche,53,400,52
+Maximumsuche,54,700,53
+Maximumsuche,55,2301,54
+Maximumsuche,56,500,55
+Maximumsuche,57,500,56
+Maximumsuche,58,500,57
+Maximumsuche,59,500,58
+Maximumsuche,60,500,59
+Maximumsuche,61,501,60
+Maximumsuche,62,500,61
+Maximumsuche,63,1000,62
+Maximumsuche,64,500,63
+Maximumsuche,65,500,64
+Maximumsuche,66,600,65
+Maximumsuche,67,800,66
+Maximumsuche,68,600,67
+Maximumsuche,69,600,68
+Maximumsuche,70,600,69
+Maximumsuche,71,1801,70
+Maximumsuche,72,5800,71
+Maximumsuche,73,600,72
+Maximumsuche,74,700,73
+Maximumsuche,75,600,74
+Maximumsuche,76,700,75
+Maximumsuche,77,700,76
+Maximumsuche,78,2899,77
+Maximumsuche,79,1300,78
+Maximumsuche,80,200,79
+Maximumsuche,81,200,80
+Maximumsuche,82,200,81
+Maximumsuche,83,200,82
+Maximumsuche,84,201,83
+Maximumsuche,85,200,84
+Maximumsuche,86,200,85
+Maximumsuche,87,200,86
+Maximumsuche,88,200,87
+Maximumsuche,89,200,88
+Maximumsuche,90,200,89
+Maximumsuche,91,200,90
+Maximumsuche,92,200,91
+Maximumsuche,93,200,92
+Maximumsuche,94,200,93
+Maximumsuche,95,200,94
+Maximumsuche,96,200,95
+Maximumsuche,97,100,96
+Maximumsuche,98,200,97
+Maximumsuche,99,200,98
+Maximumsuche,100,100,99
+Maximumsuche,101,200,100
+Maximumsuche,102,300,200
+Maximumsuche,103,500,300
+Maximumsuche,104,500,400
+Maximumsuche,105,800,500
+Maximumsuche,106,901,600
+Maximumsuche,107,1200,700
+Maximumsuche,108,1200,800
+Maximumsuche,109,14400,900
+Maximumsuche,110,1600,1000
+Maximumsuche,111,1700,1100
+Maximumsuche,112,1700,1200
+Maximumsuche,113,1900,1300
+Maximumsuche,114,2000,1400
+Maximumsuche,115,16600,1500
+Maximumsuche,116,2400,1600
+Maximumsuche,117,2601,1700
+Maximumsuche,118,2800,1800
+Maximumsuche,119,3001,1900
+Maximumsuche,120,15000,2000
+Maximumsuche,121,3201,2100
+Maximumsuche,122,3300,2200
+Maximumsuche,123,3400,2300
+Maximumsuche,124,15800,2400
+Maximumsuche,125,3801,2500
+Maximumsuche,126,3999,2600
+Maximumsuche,127,14900,2700
+Maximumsuche,128,4301,2800
+Maximumsuche,129,4199,2900
+Maximumsuche,130,22600,3000
+Maximumsuche,131,4900,3100
+Maximumsuche,132,4801,3200
+Maximumsuche,133,15000,3300
+Maximumsuche,134,5100,3400
+Maximumsuche,135,5301,3500
+Maximumsuche,136,15800,3600
+Maximumsuche,137,5699,3700
+Maximumsuche,138,15000,3800
+Maximumsuche,139,5899,3900
+Maximumsuche,140,12700,4000
+Maximumsuche,141,6199,4100
+Maximumsuche,142,13199,4200
+Maximumsuche,143,6500,4300
+Maximumsuche,144,16500,4400
+Maximumsuche,145,6800,4500
+Maximumsuche,146,18199,4600
+Maximumsuche,147,7100,4700
+Maximumsuche,148,17700,4800
+Maximumsuche,149,7399,4900
+Maximumsuche,150,17200,5000
+Maximumsuche,151,7801,5100
+Maximumsuche,152,37099,5200
+Maximumsuche,153,7900,5300
+Maximumsuche,154,17300,5400
+Maximumsuche,155,9700,5500
+Maximumsuche,156,15700,5600
+Maximumsuche,157,8999,5700
+Maximumsuche,158,21799,5800
+Maximumsuche,159,8899,5900
+Maximumsuche,160,19100,6000
+Maximumsuche,161,9100,6100
+Maximumsuche,162,15699,6200
+Maximumsuche,163,9600,6300
+Maximumsuche,164,16900,6400
+Maximumsuche,165,9500,6500
+Maximumsuche,166,64600,6600
+Maximumsuche,167,10101,6700
+Maximumsuche,168,16000,6800
+Maximumsuche,169,10500,6900
+Maximumsuche,170,14499,7000
+Maximumsuche,171,11001,7100
+Maximumsuche,172,15100,7200
+Maximumsuche,173,17600,7300
+Maximumsuche,174,11400,7400
+Maximumsuche,175,16500,7500
+Maximumsuche,176,21800,7600
+Maximumsuche,177,11800,7700
+Maximumsuche,178,15200,7800
+Maximumsuche,179,28800,7900
+Maximumsuche,180,23700,8000
+Maximumsuche,181,20801,8100
+Maximumsuche,182,21400,8200
+Maximumsuche,183,21799,8300
+Maximumsuche,184,23500,8400
+Maximumsuche,185,24899,8500
+Maximumsuche,186,24599,8600
+Maximumsuche,187,24300,8700
+Maximumsuche,188,24200,8800
+Maximumsuche,189,9500,8900
+Maximumsuche,190,12399,9000
+Maximumsuche,191,1300,9100
+Maximumsuche,192,1200,9200
+Maximumsuche,193,1300,9300
+Maximumsuche,194,1200,9400
+Maximumsuche,195,1399,9500
+Maximumsuche,196,1599,9600
+Maximumsuche,197,1501,9700
+Maximumsuche,198,1700,9800
+Maximumsuche,199,1800,9900
+Maximumsuche,200,1499,10000
+Maximumsuche,201,3301,10100
+Maximumsuche,202,1500,10200
+Maximumsuche,203,2400,10300
+Maximumsuche,204,1500,10400
+Maximumsuche,205,1300,10500
+Maximumsuche,206,1800,10600
+Maximumsuche,207,1700,10700
+Maximumsuche,208,1500,10800
+Maximumsuche,209,1500,10900
+Maximumsuche,210,1500,11000
+Maximumsuche,211,1700,11100
+Maximumsuche,212,1400,11200
+Maximumsuche,213,1700,11300
+Maximumsuche,214,6801,11400
+Maximumsuche,215,1800,11500
+Maximumsuche,216,1600,11600
+Maximumsuche,217,1600,11700
+Maximumsuche,218,1700,11800
+Maximumsuche,219,1599,11900
+Maximumsuche,220,1600,12000
+Maximumsuche,221,1800,12100
+Maximumsuche,222,2400,12200
+Maximumsuche,223,1800,12300
+Maximumsuche,224,1799,12400
+Maximumsuche,225,1999,12500
+Maximumsuche,226,5500,12600
+Maximumsuche,227,2000,12700
+Maximumsuche,228,2000,12800
+Maximumsuche,229,1801,12900
+Maximumsuche,230,2001,13000
+Maximumsuche,231,1600,13100
+Maximumsuche,232,2000,13200
+Maximumsuche,233,2400,13300
+Maximumsuche,234,1900,13400
+Maximumsuche,235,2100,13500
+Maximumsuche,236,2301,13600
+Maximumsuche,237,2100,13700
+Maximumsuche,238,2200,13800
+Maximumsuche,239,2200,13900
+Maximumsuche,240,1900,14000
+Maximumsuche,241,2600,14100
+Maximumsuche,242,1800,14200
+Maximumsuche,243,2101,14300
+Maximumsuche,244,1800,14400
+Maximumsuche,245,2101,14500
+Maximumsuche,246,2199,14600
+Maximumsuche,247,2301,14700
+Maximumsuche,248,2200,14800
+Maximumsuche,249,2200,14900
+Maximumsuche,250,2100,15000
+Maximumsuche,251,2200,15100
+Maximumsuche,252,2300,15200
+Maximumsuche,253,2100,15300
+Maximumsuche,254,2001,15400
+Maximumsuche,255,2000,15500
+Maximumsuche,256,2000,15600
+Maximumsuche,257,3301,15700
+Maximumsuche,258,2400,15800
+Maximumsuche,259,2700,15900
+Maximumsuche,260,2400,16000
+Maximumsuche,261,2300,16100
+Maximumsuche,262,1999,16200
+Maximumsuche,263,2599,16300
+Maximumsuche,264,2500,16400
+Maximumsuche,265,2200,16500
+Maximumsuche,266,2099,16600
+Maximumsuche,267,2100,16700
+Maximumsuche,268,2099,16800
+Maximumsuche,269,2200,16900
+Maximumsuche,270,2400,17000
+Maximumsuche,271,2200,17100
+Maximumsuche,272,2300,17200
+Maximumsuche,273,2499,17300
+Maximumsuche,274,2401,17400
+Maximumsuche,275,2199,17500
+Maximumsuche,276,2300,17600
+Maximumsuche,277,2200,17700
+Maximumsuche,278,2399,17800
+Maximumsuche,279,2200,17900
+Maximumsuche,280,2399,18000
+Maximumsuche,281,2301,18100
+Maximumsuche,282,2300,18200
+Maximumsuche,283,2400,18300
+Maximumsuche,284,2501,18400
+Maximumsuche,285,2900,18500
+Maximumsuche,286,2400,18600
+Maximumsuche,287,2700,18700
+Maximumsuche,288,2700,18800
+Maximumsuche,289,2600,18900
+Maximumsuche,290,2401,19000
+Maximumsuche,291,2701,19100
+Maximumsuche,292,2901,19200
+Maximumsuche,293,2900,19300
+Maximumsuche,294,2600,19400
+Maximumsuche,295,2700,19500
+Maximumsuche,296,2699,19600
+Maximumsuche,297,2601,19700
+Maximumsuche,298,3200,19800
+Maximumsuche,299,3000,19900
+Maximumsuche,300,2600,20000
+Maximumsuche,301,2600,20100
+Maximumsuche,302,3300,20200
+Maximumsuche,303,3301,20300
+Maximumsuche,304,2800,20400
+Maximumsuche,305,3000,20500
+Maximumsuche,306,2700,20600
+Maximumsuche,307,2900,20700
+Maximumsuche,308,3000,20800
+Maximumsuche,309,2800,20900
+Maximumsuche,310,2700,21000
+Maximumsuche,311,3101,21100
+Maximumsuche,312,7300,21200
+Maximumsuche,313,3300,21300
+Maximumsuche,314,2700,21400
+Maximumsuche,315,3099,21500
+Maximumsuche,316,2999,21600
+Maximumsuche,317,3000,21700
+Maximumsuche,318,2801,21800
+Maximumsuche,319,3199,21900
+Maximumsuche,320,3200,22000
+Maximumsuche,321,3199,22100
+Maximumsuche,322,3600,22200
+Maximumsuche,323,3601,22300
+Maximumsuche,324,4301,22400
+Maximumsuche,325,3900,22500
+Maximumsuche,326,3800,22600
+Maximumsuche,327,3399,22700
+Maximumsuche,328,3799,22800
+Maximumsuche,329,3701,22900
+Maximumsuche,330,3600,23000
+Maximumsuche,331,3001,23100
+Maximumsuche,332,3700,23200
+Maximumsuche,333,2901,23300
+Maximumsuche,334,3200,23400
+Maximumsuche,335,3299,23500
+Maximumsuche,336,3500,23600
+Maximumsuche,337,2999,23700
+Maximumsuche,338,3599,23800
+Maximumsuche,339,3101,23900
+Maximumsuche,340,3200,24000
+Maximumsuche,341,3200,24100
+Maximumsuche,342,3800,24200
+Maximumsuche,343,3500,24300
+Maximumsuche,344,8700,24400
+Maximumsuche,345,3300,24500
+Maximumsuche,346,3299,24600
+Maximumsuche,347,3299,24700
+Maximumsuche,348,3199,24800
+Maximumsuche,349,3100,24900
+Maximumsuche,350,3199,25000
+Maximumsuche,351,3200,25100
+Maximumsuche,352,3400,25200
+Maximumsuche,353,3200,25300
+Maximumsuche,354,3100,25400
+Maximumsuche,355,4001,25500
+Maximumsuche,356,9501,25600
+Maximumsuche,357,7800,25700
+Maximumsuche,358,6200,25800
+Maximumsuche,359,3601,25900
+Maximumsuche,360,3300,26000
+Maximumsuche,361,4201,26100
+Maximumsuche,362,3701,26200
+Maximumsuche,363,4999,26300
+Maximumsuche,364,3501,26400
+Maximumsuche,365,3501,26500
+Maximumsuche,366,3400,26600
+Maximumsuche,367,3500,26700
+Maximumsuche,368,3301,26800
+Maximumsuche,369,3601,26900
+Maximumsuche,370,3399,27000
+Maximumsuche,371,3400,27100
+Maximumsuche,372,3400,27200
+Maximumsuche,373,3301,27300
+Maximumsuche,374,3400,27400
+Maximumsuche,375,3801,27500
+Maximumsuche,376,3800,27600
+Maximumsuche,377,3701,27700
+Maximumsuche,378,3901,27800
+Maximumsuche,379,3701,27900
+Maximumsuche,380,3600,28000
+Maximumsuche,381,3900,28100
+Maximumsuche,382,3600,28200
+Maximumsuche,383,3600,28300
+Maximumsuche,384,3600,28400
+Maximumsuche,385,3599,28500
+Maximumsuche,386,3601,28600
+Maximumsuche,387,3700,28700
+Maximumsuche,388,3700,28800
+Maximumsuche,389,3799,28900
+Maximumsuche,390,3601,29000
+Maximumsuche,391,3599,29100
+Maximumsuche,392,4200,29200
+Maximumsuche,393,8899,29300
+Maximumsuche,394,4500,29400
+Maximumsuche,395,4000,29500
+Maximumsuche,396,3699,29600
+Maximumsuche,397,3800,29700
+Maximumsuche,398,3999,29800
+Maximumsuche,399,3801,29900
+Maximumsuche,400,3899,30000
+Maximumsuche,401,3900,30100
+Maximumsuche,402,4100,30200
+Maximumsuche,403,3999,30300
+Maximumsuche,404,4100,30400
+Maximumsuche,405,3799,30500
+Maximumsuche,406,3799,30600
+Maximumsuche,407,4099,30700
+Maximumsuche,408,3900,30800
+Maximumsuche,409,3900,30900
+Maximumsuche,410,4099,31000
+Maximumsuche,411,4500,31100
+Maximumsuche,412,4201,31200
+Maximumsuche,413,3900,31300
+Maximumsuche,414,3901,31400
+Maximumsuche,415,4000,31500
+Maximumsuche,416,3900,31600
+Maximumsuche,417,4001,31700
+Maximumsuche,418,4599,31800
+Maximumsuche,419,4501,31900
+Maximumsuche,420,4599,32000
+Maximumsuche,421,4300,32100
+Maximumsuche,422,4301,32200
+Maximumsuche,423,4600,32300
+Maximumsuche,424,4600,32400
+Maximumsuche,425,4300,32500
+Maximumsuche,426,4501,32600
+Maximumsuche,427,4301,32700
+Maximumsuche,428,4200,32800
+Maximumsuche,429,4299,32900
+Maximumsuche,430,4500,33000
+Maximumsuche,431,4600,33100
+Maximumsuche,432,4500,33200
+Maximumsuche,433,4600,33300
+Maximumsuche,434,4401,33400
+Maximumsuche,435,4801,33500
+Maximumsuche,436,5100,33600
+Maximumsuche,437,4701,33700
+Maximumsuche,438,5201,33800
+Maximumsuche,439,4900,33900
+Maximumsuche,440,4799,34000
+Maximumsuche,441,4600,34100
+Maximumsuche,442,5200,34200
+Maximumsuche,443,4799,34300
+Maximumsuche,444,4701,34400
+Maximumsuche,445,4701,34500
+Maximumsuche,446,4200,34600
+Maximumsuche,447,4700,34700
+Maximumsuche,448,4201,34800
+Maximumsuche,449,4901,34900
+Maximumsuche,450,9600,35000
+Maximumsuche,451,4300,35100
+Maximumsuche,452,4300,35200
+Maximumsuche,453,4400,35300
+Maximumsuche,454,4200,35400
+Maximumsuche,455,5700,35500
+Maximumsuche,456,5599,35600
+Maximumsuche,457,4801,35700
+Maximumsuche,458,5100,35800
+Maximumsuche,459,4700,35900
+Maximumsuche,460,5700,36000
+Maximumsuche,461,4500,36100
+Maximumsuche,462,4300,36200
+Maximumsuche,463,8601,36300
+Maximumsuche,464,6399,36400
+Maximumsuche,465,5200,36500
+Maximumsuche,466,4900,36600
+Maximumsuche,467,4700,36700
+Maximumsuche,468,5000,36800
+Maximumsuche,469,4699,36900
+Maximumsuche,470,4701,37000
+Maximumsuche,471,4801,37100
+Maximumsuche,472,4599,37200
+Maximumsuche,473,5300,37300
+Maximumsuche,474,4899,37400
+Maximumsuche,475,4699,37500
+Maximumsuche,476,4501,37600
+Maximumsuche,477,4700,37700
+Maximumsuche,478,4600,37800
+Maximumsuche,479,4599,37900
+Maximumsuche,480,5700,38000
+Maximumsuche,481,5499,38100
+Maximumsuche,482,5501,38200
+Maximumsuche,483,4900,38300
+Maximumsuche,484,4899,38400
+Maximumsuche,485,5500,38500
+Maximumsuche,486,5301,38600
+Maximumsuche,487,5200,38700
+Maximumsuche,488,6300,38800
+Maximumsuche,489,5100,38900
+Maximumsuche,490,4699,39000
+Maximumsuche,491,4700,39100
+Maximumsuche,492,4801,39200
+Maximumsuche,493,5001,39300
+Maximumsuche,494,4699,39400
+Maximumsuche,495,4800,39500
+Maximumsuche,496,4800,39600
+Maximumsuche,497,4800,39700
+Maximumsuche,498,4801,39800
+Maximumsuche,499,4899,39900
+Maximumsuche,500,4999,40000
+Maximumsuche,501,5200,40100
+Maximumsuche,502,5799,40200
+Maximumsuche,503,5000,40300
+Maximumsuche,504,5001,40400
+Maximumsuche,505,4900,40500
+Maximumsuche,506,5199,40600
+Maximumsuche,507,5001,40700
+Maximumsuche,508,5800,40800
+Maximumsuche,509,6201,40900
+Maximumsuche,510,5199,41000
+Maximumsuche,511,5300,41100
+Maximumsuche,512,6100,41200
+Maximumsuche,513,6001,41300
+Maximumsuche,514,5701,41400
+Maximumsuche,515,5400,41500
+Maximumsuche,516,5300,41600
+Maximumsuche,517,5100,41700
+Maximumsuche,518,5400,41800
+Maximumsuche,519,5201,41900
+Maximumsuche,520,5601,42000
+Maximumsuche,521,5400,42100
+Maximumsuche,522,5100,42200
+Maximumsuche,523,5100,42300
+Maximumsuche,524,6499,42400
+Maximumsuche,525,5600,42500
+Maximumsuche,526,5400,42600
+Maximumsuche,527,7100,42700
+Maximumsuche,528,12900,42800
+Maximumsuche,529,6299,42900
+Maximumsuche,530,5900,43000
+Maximumsuche,531,5699,43100
+Maximumsuche,532,5600,43200
+Maximumsuche,533,6200,43300
+Maximumsuche,534,5899,43400
+Maximumsuche,535,5399,43500
+Maximumsuche,536,6000,43600
+Maximumsuche,537,6499,43700
+Maximumsuche,538,6000,43800
+Maximumsuche,539,6200,43900
+Maximumsuche,540,6000,44000
+Maximumsuche,541,5700,44100
+Maximumsuche,542,7501,44200
+Maximumsuche,543,6101,44300
+Maximumsuche,544,6001,44400
+Maximumsuche,545,6201,44500
+Maximumsuche,546,6001,44600
+Maximumsuche,547,5799,44700
+Maximumsuche,548,6001,44800
+Maximumsuche,549,7100,44900
+Maximumsuche,550,6700,45000
+Maximumsuche,551,28600,45100
+Maximumsuche,552,7701,45200
+Maximumsuche,553,7400,45300
+Maximumsuche,554,6000,45400
+Maximumsuche,555,6099,45500
+Maximumsuche,556,5999,45600
+Maximumsuche,557,6101,45700
+Maximumsuche,558,11000,45800
+Maximumsuche,559,6099,45900
+Maximumsuche,560,6399,46000
+Maximumsuche,561,5900,46100
+Maximumsuche,562,6700,46200
+Maximumsuche,563,11400,46300
+Maximumsuche,564,6400,46400
+Maximumsuche,565,7400,46500
+Maximumsuche,566,13600,46600
+Maximumsuche,567,7501,46700
+Maximumsuche,568,6800,46800
+Maximumsuche,569,8101,46900
+Maximumsuche,570,7201,47000
+Maximumsuche,571,6400,47100
+Maximumsuche,572,6699,47200
+Maximumsuche,573,6601,47300
+Maximumsuche,574,6800,47400
+Maximumsuche,575,7101,47500
+Maximumsuche,576,6201,47600
+Maximumsuche,577,6300,47700
+Maximumsuche,578,7401,47800
+Maximumsuche,579,6600,47900
+Maximumsuche,580,6800,48000
+Maximumsuche,581,7301,48100
+Maximumsuche,582,7200,48200
+Maximumsuche,583,6700,48300
+Maximumsuche,584,6800,48400
+Maximumsuche,585,6800,48500
+Maximumsuche,586,6700,48600
+Maximumsuche,587,6601,48700
+Maximumsuche,588,6600,48800
+Maximumsuche,589,6600,48900
+Maximumsuche,590,6999,49000
+Maximumsuche,591,6101,49100
+Maximumsuche,592,6100,49200
+Maximumsuche,593,6400,49300
+Maximumsuche,594,6900,49400
+Maximumsuche,595,7301,49500
+Maximumsuche,596,6099,49600
+Maximumsuche,597,6501,49700
+Maximumsuche,598,7399,49800
+Maximumsuche,599,7101,49900
+Maximumsuche,600,6199,50000
+Maximumsuche,601,7000,50100
+Maximumsuche,602,6799,50200
+Maximumsuche,603,7301,50300
+Maximumsuche,604,6600,50400
+Maximumsuche,605,6201,50500
+Maximumsuche,606,8300,50600
+Maximumsuche,607,6800,50700
+Maximumsuche,608,7001,50800
+Maximumsuche,609,6900,50900
+Maximumsuche,610,7600,51000
+Maximumsuche,611,6799,51100
+Maximumsuche,612,6701,51200
+Maximumsuche,613,16101,51300
+Maximumsuche,614,7100,51400
+Maximumsuche,615,6901,51500
+Maximumsuche,616,7100,51600
+Maximumsuche,617,6301,51700
+Maximumsuche,618,6801,51800
+Maximumsuche,619,6799,51900
+Maximumsuche,620,6900,52000
+Maximumsuche,621,6700,52100
+Maximumsuche,622,8100,52200
+Maximumsuche,623,7501,52300
+Maximumsuche,624,6901,52400
+Maximumsuche,625,8700,52500
+Maximumsuche,626,8301,52600
+Maximumsuche,627,7500,52700
+Maximumsuche,628,7499,52800
+Maximumsuche,629,7001,52900
+Maximumsuche,630,7001,53000
+Maximumsuche,631,6901,53100
+Maximumsuche,632,6700,53200
+Maximumsuche,633,8200,53300
+Maximumsuche,634,7100,53400
+Maximumsuche,635,7399,53500
+Maximumsuche,636,7200,53600
+Maximumsuche,637,6901,53700
+Maximumsuche,638,14600,53800
+Maximumsuche,639,6500,53900
+Maximumsuche,640,6901,54000
+Maximumsuche,641,13200,54100
+Maximumsuche,642,7600,54200
+Maximumsuche,643,6600,54300
+Maximumsuche,644,7499,54400
+Maximumsuche,645,6699,54500
+Maximumsuche,646,9201,54600
+Maximumsuche,647,8401,54700
+Maximumsuche,648,6901,54800
+Maximumsuche,649,6899,54900
+Maximumsuche,650,9801,55000
+Maximumsuche,651,7401,55100
+Maximumsuche,652,7401,55200
+Maximumsuche,653,6700,55300
+Maximumsuche,654,18600,55400
+Maximumsuche,655,7200,55500
+Maximumsuche,656,7199,55600
+Maximumsuche,657,7699,55700
+Maximumsuche,658,8000,55800
+Maximumsuche,659,8700,55900
+Maximumsuche,660,7100,56000
+Maximumsuche,661,7900,56100
+Maximumsuche,662,7800,56200
+Maximumsuche,663,8401,56300
+Maximumsuche,664,7701,56400
+Maximumsuche,665,7799,56500
+Maximumsuche,666,7499,56600
+Maximumsuche,667,8101,56700
+Maximumsuche,668,7701,56800
+Maximumsuche,669,8600,56900
+Maximumsuche,670,8700,57000
+Maximumsuche,671,7601,57100
+Maximumsuche,672,7599,57200
+Maximumsuche,673,7800,57300
+Maximumsuche,674,8100,57400
+Maximumsuche,675,7900,57500
+Maximumsuche,676,7600,57600
+Maximumsuche,677,8600,57700
+Maximumsuche,678,19299,57800
+Maximumsuche,679,8200,57900
+Maximumsuche,680,8100,58000
+Maximumsuche,681,8000,58100
+Maximumsuche,682,8099,58200
+Maximumsuche,683,7800,58300
+Maximumsuche,684,7700,58400
+Maximumsuche,685,7601,58500
+Maximumsuche,686,7600,58600
+Maximumsuche,687,8301,58700
+Maximumsuche,688,8200,58800
+Maximumsuche,689,8701,58900
+Maximumsuche,690,8599,59000
+Maximumsuche,691,8899,59100
+Maximumsuche,692,7699,59200
+Maximumsuche,693,11300,59300
+Maximumsuche,694,9700,59400
+Maximumsuche,695,10201,59500
+Maximumsuche,696,8200,59600
+Maximumsuche,697,7500,59700
+Maximumsuche,698,9400,59800
+Maximumsuche,699,8800,59900
+Maximumsuche,700,7699,60000
+Maximumsuche,701,7701,60100
+Maximumsuche,702,8000,60200
+Maximumsuche,703,7800,60300
+Maximumsuche,704,8401,60400
+Maximumsuche,705,7800,60500
+Maximumsuche,706,8600,60600
+Maximumsuche,707,9900,60700
+Maximumsuche,708,8601,60800
+Maximumsuche,709,10200,60900
+Maximumsuche,710,8700,61000
+Maximumsuche,711,7900,61100
+Maximumsuche,712,14100,61200
+Maximumsuche,713,7900,61300
+Maximumsuche,714,9599,61400
+Maximumsuche,715,9001,61500
+Maximumsuche,716,9901,61600
+Maximumsuche,717,8600,61700
+Maximumsuche,718,8200,61800
+Maximumsuche,719,7900,61900
+Maximumsuche,720,7901,62000
+Maximumsuche,721,8200,62100
+Maximumsuche,722,8799,62200
+Maximumsuche,723,8099,62300
+Maximumsuche,724,7800,62400
+Maximumsuche,725,8100,62500
+Maximumsuche,726,8001,62600
+Maximumsuche,727,8399,62700
+Maximumsuche,728,7800,62800
+Maximumsuche,729,7700,62900
+Maximumsuche,730,8400,63000
+Maximumsuche,731,7800,63100
+Maximumsuche,732,8501,63200
+Maximumsuche,733,10001,63300
+Maximumsuche,734,10600,63400
+Maximumsuche,735,7799,63500
+Maximumsuche,736,8899,63600
+Maximumsuche,737,8499,63700
+Maximumsuche,738,8800,63800
+Maximumsuche,739,8900,63900
+Maximumsuche,740,8200,64000
+Maximumsuche,741,8800,64100
+Maximumsuche,742,8800,64200
+Maximumsuche,743,8800,64300
+Maximumsuche,744,9900,64400
+Maximumsuche,745,9700,64500
+Maximumsuche,746,7899,64600
+Maximumsuche,747,10001,64700
+Maximumsuche,748,7999,64800
+Maximumsuche,749,8201,64900
+Maximumsuche,750,9400,65000
+Maximumsuche,751,8100,65100
+Maximumsuche,752,8099,65200
+Maximumsuche,753,8401,65300
+Maximumsuche,754,9500,65400
+Maximumsuche,755,9300,65500
+Maximumsuche,756,9099,65600
+Maximumsuche,757,8600,65700
+Maximumsuche,758,8100,65800
+Maximumsuche,759,9599,65900
+Maximumsuche,760,8500,66000
+Maximumsuche,761,8800,66100
+Maximumsuche,762,12300,66200
+Maximumsuche,763,13300,66300
+Maximumsuche,764,10101,66400
+Maximumsuche,765,8600,66500
+Maximumsuche,766,8299,66600
+Maximumsuche,767,9899,66700
+Maximumsuche,768,10401,66800
+Maximumsuche,769,11301,66900
+Maximumsuche,770,12900,67000
+Maximumsuche,771,8600,67100
+Maximumsuche,772,15000,67200
+Maximumsuche,773,11300,67300
+Maximumsuche,774,10700,67400
+Maximumsuche,775,8100,67500
+Maximumsuche,776,8499,67600
+Maximumsuche,777,8300,67700
+Maximumsuche,778,8499,67800
+Maximumsuche,779,9501,67900
+Maximumsuche,780,8800,68000
+Maximumsuche,781,9001,68100
+Maximumsuche,782,8600,68200
+Maximumsuche,783,9300,68300
+Maximumsuche,784,8500,68400
+Maximumsuche,785,11900,68500
+Maximumsuche,786,9499,68600
+Maximumsuche,787,9601,68700
+Maximumsuche,788,9800,68800
+Maximumsuche,789,17899,68900
+Maximumsuche,790,8799,69000
+Maximumsuche,791,8800,69100
+Maximumsuche,792,15300,69200
+Maximumsuche,793,8701,69300
+Maximumsuche,794,9300,69400
+Maximumsuche,795,9001,69500
+Maximumsuche,796,8699,69600
+Maximumsuche,797,8800,69700
+Maximumsuche,798,8500,69800
+Maximumsuche,799,8601,69900
+Maximumsuche,800,8600,70000
+Maximumsuche,801,10001,70100
+Maximumsuche,802,8399,70200
+Maximumsuche,803,8599,70300
+Maximumsuche,804,9100,70400
+Maximumsuche,805,9100,70500
+Maximumsuche,806,8600,70600
+Maximumsuche,807,8700,70700
+Maximumsuche,808,9300,70800
+Maximumsuche,809,9799,70900
+Maximumsuche,810,9100,71000
+Maximumsuche,811,8900,71100
+Maximumsuche,812,9600,71200
+Maximumsuche,813,9200,71300
+Maximumsuche,814,10001,71400
+Maximumsuche,815,9300,71500
+Maximumsuche,816,9799,71600
+Maximumsuche,817,8801,71700
+Maximumsuche,818,9100,71800
+Maximumsuche,819,9299,71900
+Maximumsuche,820,12500,72000
+Maximumsuche,821,9501,72100
+Maximumsuche,822,10200,72200
+Maximumsuche,823,10100,72300
+Maximumsuche,824,11799,72400
+Maximumsuche,825,9199,72500
+Maximumsuche,826,10200,72600
+Maximumsuche,827,9901,72700
+Maximumsuche,828,9800,72800
+Maximumsuche,829,10200,72900
+Maximumsuche,830,9500,73000
+Maximumsuche,831,9900,73100
+Maximumsuche,832,9600,73200
+Maximumsuche,833,11200,73300
+Maximumsuche,834,9600,73400
+Maximumsuche,835,10000,73500
+Maximumsuche,836,9700,73600
+Maximumsuche,837,10200,73700
+Maximumsuche,838,10500,73800
+Maximumsuche,839,11500,73900
+Maximumsuche,840,10101,74000
+Maximumsuche,841,11000,74100
+Maximumsuche,842,13400,74200
+Maximumsuche,843,14100,74300
+Maximumsuche,844,17300,74400
+Maximumsuche,845,10600,74500
+Maximumsuche,846,9699,74600
+Maximumsuche,847,11500,74700
+Maximumsuche,848,9300,74800
+Maximumsuche,849,9200,74900
+Maximumsuche,850,10199,75000
+Maximumsuche,851,9900,75100
+Maximumsuche,852,10200,75200
+Maximumsuche,853,10801,75300
+Maximumsuche,854,10600,75400
+Maximumsuche,855,10200,75500
+Maximumsuche,856,10599,75600
+Maximumsuche,857,10701,75700
+Maximumsuche,858,10401,75800
+Maximumsuche,859,10899,75900
+Maximumsuche,860,10601,76000
+Maximumsuche,861,12599,76100
+Maximumsuche,862,9500,76200
+Maximumsuche,863,9800,76300
+Maximumsuche,864,9899,76400
+Maximumsuche,865,12299,76500
+Maximumsuche,866,16900,76600
+Maximumsuche,867,11199,76700
+Maximumsuche,868,10001,76800
+Maximumsuche,869,10799,76900
+Maximumsuche,870,10499,77000
+Maximumsuche,871,10600,77100
+Maximumsuche,872,9701,77200
+Maximumsuche,873,12099,77300
+Maximumsuche,874,11299,77400
+Maximumsuche,875,10801,77500
+Maximumsuche,876,10099,77600
+Maximumsuche,877,9701,77700
+Maximumsuche,878,11300,77800
+Maximumsuche,879,9700,77900
+Maximumsuche,880,10899,78000
+Maximumsuche,881,10601,78100
+Maximumsuche,882,9899,78200
+Maximumsuche,883,16499,78300
+Maximumsuche,884,10901,78400
+Maximumsuche,885,9700,78500
+Maximumsuche,886,11700,78600
+Maximumsuche,887,10401,78700
+Maximumsuche,888,10200,78800
+Maximumsuche,889,10000,78900
+Maximumsuche,890,10099,79000
+Maximumsuche,891,12201,79100
+Maximumsuche,892,10099,79200
+Maximumsuche,893,10399,79300
+Maximumsuche,894,10800,79400
+Maximumsuche,895,10301,79500
+Maximumsuche,896,10100,79600
+Maximumsuche,897,10601,79700
+Maximumsuche,898,13900,79800
+Maximumsuche,899,10200,79900
+Maximumsuche,900,10300,80000
+Maximumsuche,901,11100,80100
+Maximumsuche,902,11101,80200
+Maximumsuche,903,10201,80300
+Maximumsuche,904,11099,80400
+Maximumsuche,905,10300,80500
+Maximumsuche,906,11201,80600
+Maximumsuche,907,17000,80700
+Maximumsuche,908,10201,80800
+Maximumsuche,909,11701,80900
+Maximumsuche,910,10300,81000
+Maximumsuche,911,10100,81100
+Maximumsuche,912,11300,81200
+Maximumsuche,913,11401,81300
+Maximumsuche,914,11100,81400
+Maximumsuche,915,18900,81500
+Maximumsuche,916,10701,81600
+Maximumsuche,917,11099,81700
+Maximumsuche,918,10301,81800
+Maximumsuche,919,10700,81900
+Maximumsuche,920,10400,82000
+Maximumsuche,921,11001,82100
+Maximumsuche,922,10500,82200
+Maximumsuche,923,10099,82300
+Maximumsuche,924,10400,82400
+Maximumsuche,925,10199,82500
+Maximumsuche,926,10000,82600
+Maximumsuche,927,10500,82700
+Maximumsuche,928,10300,82800
+Maximumsuche,929,10300,82900
+Maximumsuche,930,10100,83000
+Maximumsuche,931,11100,83100
+Maximumsuche,932,10699,83200
+Maximumsuche,933,11901,83300
+Maximumsuche,934,10399,83400
+Maximumsuche,935,11101,83500
+Maximumsuche,936,10101,83600
+Maximumsuche,937,10501,83700
+Maximumsuche,938,10900,83800
+Maximumsuche,939,13100,83900
+Maximumsuche,940,11500,84000
+Maximumsuche,941,10799,84100
+Maximumsuche,942,10400,84200
+Maximumsuche,943,10499,84300
+Maximumsuche,944,12600,84400
+Maximumsuche,945,10299,84500
+Maximumsuche,946,11000,84600
+Maximumsuche,947,10700,84700
+Maximumsuche,948,10800,84800
+Maximumsuche,949,16300,84900
+Maximumsuche,950,10500,85000
+Maximumsuche,951,11901,85100
+Maximumsuche,952,11399,85200
+Maximumsuche,953,12701,85300
+Maximumsuche,954,11199,85400
+Maximumsuche,955,13100,85500
+Maximumsuche,956,10799,85600
+Maximumsuche,957,11999,85700
+Maximumsuche,958,11699,85800
+Maximumsuche,959,12300,85900
+Maximumsuche,960,11801,86000
+Maximumsuche,961,12900,86100
+Maximumsuche,962,10999,86200
+Maximumsuche,963,11199,86300
+Maximumsuche,964,15600,86400
+Maximumsuche,965,10299,86500
+Maximumsuche,966,15200,86600
+Maximumsuche,967,10701,86700
+Maximumsuche,968,11699,86800
+Maximumsuche,969,10800,86900
+Maximumsuche,970,10600,87000
+Maximumsuche,971,11000,87100
+Maximumsuche,972,10800,87200
+Maximumsuche,973,11700,87300
+Maximumsuche,974,10900,87400
+Maximumsuche,975,10699,87500
+Maximumsuche,976,11101,87600
+Maximumsuche,977,11401,87700
+Maximumsuche,978,10699,87800
+Maximumsuche,979,11099,87900
+Maximumsuche,980,10799,88000
+Maximumsuche,981,11100,88100
+Maximumsuche,982,10800,88200
+Maximumsuche,983,10799,88300
+Maximumsuche,984,11200,88400
+Maximumsuche,985,11300,88500
+Maximumsuche,986,11100,88600
+Maximumsuche,987,11600,88700
+Maximumsuche,988,11400,88800
+Maximumsuche,989,10900,88900
+Maximumsuche,990,11600,89000
+Maximumsuche,991,11100,89100
+Maximumsuche,992,11400,89200
+Maximumsuche,993,16000,89300
+Maximumsuche,994,11000,89400
+Maximumsuche,995,11701,89500
+Maximumsuche,996,11400,89600
+Maximumsuche,997,11099,89700
+Maximumsuche,998,11500,89800
+Maximumsuche,999,10901,89900
+Maximumsuche,1000,11400,90000
+Maximumsuche,1001,11500,90100
+Maximumsuche,1002,11301,90200
+Maximumsuche,1003,10900,90300
+Maximumsuche,1004,11400,90400
+Maximumsuche,1005,10901,90500
+Maximumsuche,1006,11700,90600
+Maximumsuche,1007,11299,90700
+Maximumsuche,1008,12500,90800
+Maximumsuche,1009,11900,90900
+Maximumsuche,1010,10899,91000
+Maximumsuche,1011,11599,91100
+Maximumsuche,1012,17800,91200
+Maximumsuche,1013,15900,91300
+Maximumsuche,1014,19499,91400
+Maximumsuche,1015,19099,91500
+Maximumsuche,1016,16800,91600
+Maximumsuche,1017,15900,91700
+Maximumsuche,1018,25201,91800
+Maximumsuche,1019,19400,91900
+Maximumsuche,1020,17500,92000
+Maximumsuche,1021,13700,92100
+Maximumsuche,1022,15600,92200
+Maximumsuche,1023,14200,92300
+Maximumsuche,1024,13700,92400
+Maximumsuche,1025,15200,92500
+Maximumsuche,1026,14100,92600
+Maximumsuche,1027,14901,92700
+Maximumsuche,1028,14200,92800
+Maximumsuche,1029,16400,92900
+Maximumsuche,1030,15400,93000
+Maximumsuche,1031,16000,93100
+Maximumsuche,1032,16100,93200
+Maximumsuche,1033,15100,93300
+Maximumsuche,1034,14201,93400
+Maximumsuche,1035,15200,93500
+Maximumsuche,1036,15100,93600
+Maximumsuche,1037,14199,93700
+Maximumsuche,1038,14100,93800
+Maximumsuche,1039,16200,93900
+Maximumsuche,1040,14400,94000
+Maximumsuche,1041,14600,94100
+Maximumsuche,1042,15200,94200
+Maximumsuche,1043,14600,94300
+Maximumsuche,1044,16200,94400
+Maximumsuche,1045,14500,94500
+Maximumsuche,1046,14799,94600
+Maximumsuche,1047,14400,94700
+Maximumsuche,1048,16400,94800
+Maximumsuche,1049,15000,94900
+Maximumsuche,1050,16200,95000
+Maximumsuche,1051,14100,95100
+Maximumsuche,1052,14700,95200
+Maximumsuche,1053,18799,95300
+Maximumsuche,1054,14500,95400
+Maximumsuche,1055,13300,95500
+Maximumsuche,1056,15100,95600
+Maximumsuche,1057,12200,95700
+Maximumsuche,1058,12199,95800
+Maximumsuche,1059,12200,95900
+Maximumsuche,1060,12600,96000
+Maximumsuche,1061,12501,96100
+Maximumsuche,1062,12201,96200
+Maximumsuche,1063,12600,96300
+Maximumsuche,1064,12800,96400
+Maximumsuche,1065,13700,96500
+Maximumsuche,1066,24701,96600
+Maximumsuche,1067,15000,96700
+Maximumsuche,1068,13200,96800
+Maximumsuche,1069,13800,96900
+Maximumsuche,1070,12999,97000
+Maximumsuche,1071,13099,97100
+Maximumsuche,1072,13200,97200
+Maximumsuche,1073,12400,97300
+Maximumsuche,1074,13100,97400
+Maximumsuche,1075,12100,97500
+Maximumsuche,1076,12601,97600
+Maximumsuche,1077,12699,97700
+Maximumsuche,1078,13300,97800
+Maximumsuche,1079,12599,97900
+Maximumsuche,1080,13901,98000
+Maximumsuche,1081,14300,98100
+Maximumsuche,1082,15300,98200
+Maximumsuche,1083,13600,98300
+Maximumsuche,1084,12499,98400
+Maximumsuche,1085,14500,98500
+Maximumsuche,1086,18099,98600
+Maximumsuche,1087,13601,98700
+Maximumsuche,1088,15200,98800
+Maximumsuche,1089,12501,98900
+Maximumsuche,1090,15300,99000
+Maximumsuche,1091,14000,99100
+Maximumsuche,1092,14400,99200
+Maximumsuche,1093,15000,99300
+Maximumsuche,1094,12400,99400
+Maximumsuche,1095,12600,99500
+Maximumsuche,1096,13001,99600
+Maximumsuche,1097,14700,99700
+Maximumsuche,1098,12699,99800
+Maximumsuche,1099,12500,99900
+Maximumsuche,1100,13000,100000
+Maximumsuche,1101,12900,100100
+Maximumsuche,1102,13401,100200
+Maximumsuche,1103,12300,100300
+Maximumsuche,1104,12500,100400
+Maximumsuche,1105,12900,100500
+Maximumsuche,1106,12200,100600
+Maximumsuche,1107,13201,100700
+Maximumsuche,1108,13600,100800
+Maximumsuche,1109,12800,100900
+Maximumsuche,1110,13700,101000
+Maximumsuche,1111,13400,101100
+Maximumsuche,1112,15300,101200
+Maximumsuche,1113,13000,101300
+Maximumsuche,1114,12600,101400
+Maximumsuche,1115,12499,101500
+Maximumsuche,1116,12600,101600
+Maximumsuche,1117,13899,101700
+Maximumsuche,1118,13701,101800
+Maximumsuche,1119,13300,101900
+Maximumsuche,1120,12400,102000
+Maximumsuche,1121,12900,102100
+Maximumsuche,1122,13000,102200
+Maximumsuche,1123,13001,102300
+Maximumsuche,1124,12600,102400
+Maximumsuche,1125,12799,102500
+Maximumsuche,1126,13800,102600
+Maximumsuche,1127,13500,102700
+Maximumsuche,1128,13100,102800
+Maximumsuche,1129,12800,102900
+Maximumsuche,1130,20501,103000
+Maximumsuche,1131,16800,103100
+Maximumsuche,1132,13699,103200
+Maximumsuche,1133,39501,103300
+Maximumsuche,1134,13399,103400
+Maximumsuche,1135,12500,103500
+Maximumsuche,1136,12700,103600
+Maximumsuche,1137,13600,103700
+Maximumsuche,1138,13500,103800
+Maximumsuche,1139,12900,103900
+Maximumsuche,1140,13801,104000
+Maximumsuche,1141,12799,104100
+Maximumsuche,1142,13400,104200
+Maximumsuche,1143,13000,104300
+Maximumsuche,1144,13500,104400
+Maximumsuche,1145,12899,104500
+Maximumsuche,1146,13300,104600
+Maximumsuche,1147,13800,104700
+Maximumsuche,1148,13100,104800
+Maximumsuche,1149,13300,104900
+Maximumsuche,1150,13900,105000
+Maximumsuche,1151,12900,105100
+Maximumsuche,1152,13900,105200
+Maximumsuche,1153,13500,105300
+Maximumsuche,1154,13200,105400
+Maximumsuche,1155,17800,105500
+Maximumsuche,1156,13500,105600
+Maximumsuche,1157,13100,105700
+Maximumsuche,1158,13300,105800
+Maximumsuche,1159,13901,105900
+Maximumsuche,1160,14800,106000
+Maximumsuche,1161,13500,106100
+Maximumsuche,1162,13900,106200
+Maximumsuche,1163,13700,106300
+Maximumsuche,1164,13300,106400
+Maximumsuche,1165,13600,106500
+Maximumsuche,1166,14200,106600
+Maximumsuche,1167,13900,106700
+Maximumsuche,1168,14400,106800
+Maximumsuche,1169,14500,106900
+Maximumsuche,1170,14400,107000
+Maximumsuche,1171,14900,107100
+Maximumsuche,1172,14200,107200
+Maximumsuche,1173,13400,107300
+Maximumsuche,1174,20501,107400
+Maximumsuche,1175,13300,107500
+Maximumsuche,1176,13700,107600
+Maximumsuche,1177,13600,107700
+Maximumsuche,1178,14700,107800
+Maximumsuche,1179,14100,107900
+Maximumsuche,1180,13700,108000
+Maximumsuche,1181,13301,108100
+Maximumsuche,1182,14800,108200
+Maximumsuche,1183,13101,108300
+Maximumsuche,1184,14000,108400
+Maximumsuche,1185,15100,108500
+Maximumsuche,1186,14500,108600
+Maximumsuche,1187,21099,108700
+Maximumsuche,1188,13900,108800
+Maximumsuche,1189,13500,108900
+Maximumsuche,1190,13800,109000
+Maximumsuche,1191,13600,109100
+Maximumsuche,1192,13900,109200
+Maximumsuche,1193,13500,109300
+Maximumsuche,1194,26100,109400
+Maximumsuche,1195,27100,109500
+Maximumsuche,1196,36199,109600
+Maximumsuche,1197,25100,109700
+Maximumsuche,1198,16400,109800
+Maximumsuche,1199,20399,109900
+Maximumsuche,1200,13700,110000
+Maximumsuche,1201,14500,110100
+Maximumsuche,1202,14801,110200
+Maximumsuche,1203,15400,110300
+Maximumsuche,1204,16800,110400
+Maximumsuche,1205,15900,110500
+Maximumsuche,1206,43000,110600
+Maximumsuche,1207,15400,110700
+Maximumsuche,1208,14600,110800
+Maximumsuche,1209,13700,110900
+Maximumsuche,1210,16300,111000
+Maximumsuche,1211,16000,111100
+Maximumsuche,1212,14900,111200
+Maximumsuche,1213,13500,111300
+Maximumsuche,1214,14599,111400
+Maximumsuche,1215,14600,111500
+Maximumsuche,1216,16800,111600
+Maximumsuche,1217,16300,111700
+Maximumsuche,1218,15500,111800
+Maximumsuche,1219,14500,111900
+Maximumsuche,1220,15800,112000
+Maximumsuche,1221,14301,112100
+Maximumsuche,1222,15200,112200
+Maximumsuche,1223,15100,112300
+Maximumsuche,1224,15800,112400
+Maximumsuche,1225,14499,112500
+Maximumsuche,1226,14000,112600
+Maximumsuche,1227,15000,112700
+Maximumsuche,1228,15400,112800
+Maximumsuche,1229,16400,112900
+Maximumsuche,1230,14700,113000
+Maximumsuche,1231,13800,113100
+Maximumsuche,1232,14100,113200
+Maximumsuche,1233,14800,113300
+Maximumsuche,1234,14099,113400
+Maximumsuche,1235,15600,113500
+Maximumsuche,1236,15300,113600
+Maximumsuche,1237,14800,113700
+Maximumsuche,1238,19600,113800
+Maximumsuche,1239,15800,113900
+Maximumsuche,1240,14500,114000
+Maximumsuche,1241,15600,114100
+Maximumsuche,1242,15200,114200
+Maximumsuche,1243,15000,114300
+Maximumsuche,1244,15700,114400
+Maximumsuche,1245,15000,114500
+Maximumsuche,1246,18499,114600
+Maximumsuche,1247,15400,114700
+Maximumsuche,1248,32799,114800
+Maximumsuche,1249,14700,114900
+Maximumsuche,1250,43100,115000
+Maximumsuche,1251,18501,115100
+Maximumsuche,1252,14600,115200
+Maximumsuche,1253,16900,115300
+Maximumsuche,1254,15200,115400
+Maximumsuche,1255,14800,115500
+Maximumsuche,1256,16600,115600
+Maximumsuche,1257,15800,115700
+Maximumsuche,1258,14901,115800
+Maximumsuche,1259,14900,115900
+Maximumsuche,1260,17100,116000
+Maximumsuche,1261,13999,116100
+Maximumsuche,1262,14600,116200
+Maximumsuche,1263,15200,116300
+Maximumsuche,1264,14400,116400
+Maximumsuche,1265,16000,116500
+Maximumsuche,1266,15500,116600
+Maximumsuche,1267,15700,116700
+Maximumsuche,1268,16700,116800
+Maximumsuche,1269,15900,116900
+Maximumsuche,1270,15200,117000
+Maximumsuche,1271,14600,117100
+Maximumsuche,1272,17000,117200
+Maximumsuche,1273,16501,117300
+Maximumsuche,1274,16700,117400
+Maximumsuche,1275,15900,117500
+Maximumsuche,1276,14900,117600
+Maximumsuche,1277,18100,117700
+Maximumsuche,1278,18000,117800
+Maximumsuche,1279,18499,117900
+Maximumsuche,1280,18500,118000
+Maximumsuche,1281,22500,118100
+Maximumsuche,1282,16600,118200
+Maximumsuche,1283,18301,118300
+Maximumsuche,1284,16600,118400
+Maximumsuche,1285,16000,118500
+Maximumsuche,1286,15000,118600
+Maximumsuche,1287,16500,118700
+Maximumsuche,1288,15300,118800
+Maximumsuche,1289,14300,118900
+Maximumsuche,1290,24501,119000
+Maximumsuche,1291,18101,119100
+Maximumsuche,1292,16999,119200
+Maximumsuche,1293,17300,119300
+Maximumsuche,1294,18099,119400
+Maximumsuche,1295,17700,119500
+Maximumsuche,1296,17700,119600
+Maximumsuche,1297,18401,119700
+Maximumsuche,1298,21601,119800
+Maximumsuche,1299,17400,119900
+Maximumsuche,1300,18200,120000
+Maximumsuche,1301,19100,120100
+Maximumsuche,1302,18000,120200
+Maximumsuche,1303,22599,120300
+Maximumsuche,1304,18099,120400
+Maximumsuche,1305,18799,120500
+Maximumsuche,1306,17699,120600
+Maximumsuche,1307,17600,120700
+Maximumsuche,1308,17400,120800
+Maximumsuche,1309,17801,120900
+Maximumsuche,1310,18201,121000
+Maximumsuche,1311,17400,121100
+Maximumsuche,1312,18700,121200
+Maximumsuche,1313,18200,121300
+Maximumsuche,1314,18600,121400
+Maximumsuche,1315,17799,121500
+Maximumsuche,1316,20200,121600
+Maximumsuche,1317,15100,121700
+Maximumsuche,1318,17800,121800
+Maximumsuche,1319,18201,121900
+Maximumsuche,1320,18701,122000
+Maximumsuche,1321,18100,122100
+Maximumsuche,1322,19100,122200
+Maximumsuche,1323,17400,122300
+Maximumsuche,1324,19400,122400
+Maximumsuche,1325,18300,122500
+Maximumsuche,1326,17700,122600
+Maximumsuche,1327,18100,122700
+Maximumsuche,1328,18800,122800
+Maximumsuche,1329,19199,122900
+Maximumsuche,1330,51901,123000
+Maximumsuche,1331,45400,123100
+Maximumsuche,1332,37501,123200
+Maximumsuche,1333,29600,123300
+Maximumsuche,1334,33100,123400
+Maximumsuche,1335,33501,123500
+Maximumsuche,1336,34200,123600
+Maximumsuche,1337,23501,123700
+Maximumsuche,1338,22999,123800
+Maximumsuche,1339,22601,123900
+Maximumsuche,1340,20799,124000
+Maximumsuche,1341,20999,124100
+Maximumsuche,1342,20801,124200
+Maximumsuche,1343,30700,124300
+Maximumsuche,1344,20100,124400
+Maximumsuche,1345,22099,124500
+Maximumsuche,1346,21400,124600
+Maximumsuche,1347,22299,124700
+Maximumsuche,1348,20101,124800
+Maximumsuche,1349,24599,124900
+Maximumsuche,1350,21200,125000
+Maximumsuche,1351,20101,125100
+Maximumsuche,1352,18700,125200
+Maximumsuche,1353,20101,125300
+Maximumsuche,1354,21799,125400
+Maximumsuche,1355,19201,125500
+Maximumsuche,1356,25401,125600
+Maximumsuche,1357,22399,125700
+Maximumsuche,1358,18800,125800
+Maximumsuche,1359,19701,125900
+Maximumsuche,1360,21099,126000
+Maximumsuche,1361,19299,126100
+Maximumsuche,1362,18700,126200
+Maximumsuche,1363,19100,126300
+Maximumsuche,1364,19600,126400
+Maximumsuche,1365,18800,126500
+Maximumsuche,1366,18699,126600
+Maximumsuche,1367,18800,126700
+Maximumsuche,1368,19401,126800
+Maximumsuche,1369,19600,126900
+Maximumsuche,1370,20099,127000
+Maximumsuche,1371,18801,127100
+Maximumsuche,1372,19500,127200
+Maximumsuche,1373,18600,127300
+Maximumsuche,1374,19599,127400
+Maximumsuche,1375,19100,127500
+Maximumsuche,1376,19201,127600
+Maximumsuche,1377,24500,127700
+Maximumsuche,1378,18800,127800
+Maximumsuche,1379,19299,127900
+Maximumsuche,1380,18600,128000
+Maximumsuche,1381,19901,128100
+Maximumsuche,1382,19799,128200
+Maximumsuche,1383,20200,128300
+Maximumsuche,1384,19700,128400
+Maximumsuche,1385,19901,128500
+Maximumsuche,1386,18799,128600
+Maximumsuche,1387,24099,128700
+Maximumsuche,1388,20400,128800
+Maximumsuche,1389,19901,128900
+Maximumsuche,1390,18900,129000
+Maximumsuche,1391,24800,129100
+Maximumsuche,1392,20100,129200
+Maximumsuche,1393,19099,129300
+Maximumsuche,1394,19500,129400
+Maximumsuche,1395,24501,129500
+Maximumsuche,1396,18999,129600
+Maximumsuche,1397,19200,129700
+Maximumsuche,1398,19299,129800
+Maximumsuche,1399,19500,129900
+Maximumsuche,1400,19101,130000
+Maximumsuche,1401,19000,130100
+Maximumsuche,1402,19400,130200
+Maximumsuche,1403,25901,130300
+Maximumsuche,1404,26200,130400
+Maximumsuche,1405,27300,130500
+Maximumsuche,1406,23901,130600
+Maximumsuche,1407,23101,130700
+Maximumsuche,1408,22800,130800
+Maximumsuche,1409,19700,130900
+Maximumsuche,1410,19900,131000
+Maximumsuche,1411,19900,131100
+Maximumsuche,1412,19200,131200
+Maximumsuche,1413,20501,131300
+Maximumsuche,1414,21300,131400
+Maximumsuche,1415,22601,131500
+Maximumsuche,1416,21601,131600
+Maximumsuche,1417,20499,131700
+Maximumsuche,1418,19900,131800
+Maximumsuche,1419,26101,131900
+Maximumsuche,1420,22401,132000
+Maximumsuche,1421,20200,132100
+Maximumsuche,1422,19801,132200
+Maximumsuche,1423,19800,132300
+Maximumsuche,1424,20301,132400
+Maximumsuche,1425,20001,132500
+Maximumsuche,1426,24100,132600
+Maximumsuche,1427,22500,132700
+Maximumsuche,1428,21999,132800
+Maximumsuche,1429,20301,132900
+Maximumsuche,1430,24800,133000
+Maximumsuche,1431,21900,133100
+Maximumsuche,1432,20200,133200
+Maximumsuche,1433,25701,133300
+Maximumsuche,1434,21800,133400
+Maximumsuche,1435,21999,133500
+Maximumsuche,1436,20099,133600
+Maximumsuche,1437,19700,133700
+Maximumsuche,1438,21000,133800
+Maximumsuche,1439,20700,133900
+Maximumsuche,1440,20600,134000
+Maximumsuche,1441,26101,134100
+Maximumsuche,1442,20299,134200
+Maximumsuche,1443,20901,134300
+Maximumsuche,1444,20000,134400
+Maximumsuche,1445,20400,134500
+Maximumsuche,1446,20000,134600
+Maximumsuche,1447,20801,134700
+Maximumsuche,1448,20599,134800
+Maximumsuche,1449,20599,134900
+Maximumsuche,1450,21301,135000
+Maximumsuche,1451,20400,135100
+Maximumsuche,1452,20200,135200
+Maximumsuche,1453,21000,135300
+Maximumsuche,1454,21400,135400
+Maximumsuche,1455,21000,135500
+Maximumsuche,1456,20700,135600
+Maximumsuche,1457,20700,135700
+Maximumsuche,1458,21400,135800
+Maximumsuche,1459,24600,135900
+Maximumsuche,1460,20901,136000
+Maximumsuche,1461,21300,136100
+Maximumsuche,1462,20500,136200
+Maximumsuche,1463,25299,136300
+Maximumsuche,1464,57101,136400
+Maximumsuche,1465,40501,136500
+Maximumsuche,1466,31501,136600
+Maximumsuche,1467,50000,136700
+Maximumsuche,1468,33700,136800
+Maximumsuche,1469,24601,136900
+Maximumsuche,1470,21900,137000
+Maximumsuche,1471,21199,137100
+Maximumsuche,1472,21100,137200
+Maximumsuche,1473,20100,137300
+Maximumsuche,1474,21000,137400
+Maximumsuche,1475,21199,137500
+Maximumsuche,1476,21600,137600
+Maximumsuche,1477,21500,137700
+Maximumsuche,1478,24301,137800
+Maximumsuche,1479,20899,137900
+Maximumsuche,1480,21699,138000
+Maximumsuche,1481,21499,138100
+Maximumsuche,1482,21599,138200
+Maximumsuche,1483,23800,138300
+Maximumsuche,1484,26699,138400
+Maximumsuche,1485,21199,138500
+Maximumsuche,1486,22099,138600
+Maximumsuche,1487,21399,138700
+Maximumsuche,1488,20201,138800
+Maximumsuche,1489,20599,138900
+Maximumsuche,1490,25500,139000
+Maximumsuche,1491,20600,139100
+Maximumsuche,1492,21399,139200
+Maximumsuche,1493,20999,139300
+Maximumsuche,1494,20201,139400
+Maximumsuche,1495,23401,139500
+Maximumsuche,1496,20500,139600
+Maximumsuche,1497,26000,139700
+Maximumsuche,1498,21900,139800
+Maximumsuche,1499,21600,139900
+Maximumsuche,1500,22501,140000
+Maximumsuche,1501,21900,140100
+Maximumsuche,1502,26699,140200
+Maximumsuche,1503,24400,140300
+Maximumsuche,1504,45700,140400
+Maximumsuche,1505,27799,140500
+Maximumsuche,1506,21799,140600
+Maximumsuche,1507,22099,140700
+Maximumsuche,1508,23701,140800
+Maximumsuche,1509,23901,140900
+Maximumsuche,1510,24900,141000
+Maximumsuche,1511,20700,141100
+Maximumsuche,1512,22199,141200
+Maximumsuche,1513,21900,141300
+Maximumsuche,1514,21801,141400
+Maximumsuche,1515,22100,141500
+Maximumsuche,1516,21001,141600
+Maximumsuche,1517,21200,141700
+Maximumsuche,1518,24800,141800
+Maximumsuche,1519,21700,141900
+Maximumsuche,1520,21099,142000
+Maximumsuche,1521,24600,142100
+Maximumsuche,1522,21300,142200
+Maximumsuche,1523,20500,142300
+Maximumsuche,1524,21299,142400
+Maximumsuche,1525,20400,142500
+Maximumsuche,1526,20200,142600
+Maximumsuche,1527,20199,142700
+Maximumsuche,1528,20399,142800
+Maximumsuche,1529,19900,142900
+Maximumsuche,1530,21500,143000
+Maximumsuche,1531,21000,143100
+Maximumsuche,1532,20801,143200
+Maximumsuche,1533,20401,143300
+Maximumsuche,1534,19600,143400
+Maximumsuche,1535,21300,143500
+Maximumsuche,1536,20901,143600
+Maximumsuche,1537,24999,143700
+Maximumsuche,1538,20700,143800
+Maximumsuche,1539,20901,143900
+Maximumsuche,1540,21799,144000
+Maximumsuche,1541,24501,144100
+Maximumsuche,1542,22200,144200
+Maximumsuche,1543,27700,144300
+Maximumsuche,1544,22900,144400
+Maximumsuche,1545,22401,144500
+Maximumsuche,1546,21900,144600
+Maximumsuche,1547,28300,144700
+Maximumsuche,1548,27300,144800
+Maximumsuche,1549,23000,144900
+Maximumsuche,1550,20399,145000
+Maximumsuche,1551,22600,145100
+Maximumsuche,1552,22001,145200
+Maximumsuche,1553,21201,145300
+Maximumsuche,1554,23699,145400
+Maximumsuche,1555,21001,145500
+Maximumsuche,1556,26000,145600
+Maximumsuche,1557,22001,145700
+Maximumsuche,1558,21299,145800
+Maximumsuche,1559,21301,145900
+Maximumsuche,1560,20600,146000
+Maximumsuche,1561,20700,146100
+Maximumsuche,1562,23300,146200
+Maximumsuche,1563,22300,146300
+Maximumsuche,1564,21299,146400
+Maximumsuche,1565,21401,146500
+Maximumsuche,1566,25899,146600
+Maximumsuche,1567,21300,146700
+Maximumsuche,1568,21600,146800
+Maximumsuche,1569,21299,146900
+Maximumsuche,1570,21900,147000
+Maximumsuche,1571,21600,147100
+Maximumsuche,1572,19900,147200
+Maximumsuche,1573,20401,147300
+Maximumsuche,1574,20800,147400
+Maximumsuche,1575,20300,147500
+Maximumsuche,1576,21999,147600
+Maximumsuche,1577,21899,147700
+Maximumsuche,1578,25400,147800
+Maximumsuche,1579,24301,147900
+Maximumsuche,1580,24200,148000
+Maximumsuche,1581,21401,148100
+Maximumsuche,1582,22099,148200
+Maximumsuche,1583,17999,148300
+Maximumsuche,1584,21799,148400
+Maximumsuche,1585,20800,148500
+Maximumsuche,1586,23100,148600
+Maximumsuche,1587,21700,148700
+Maximumsuche,1588,20399,148800
+Maximumsuche,1589,20700,148900
+Maximumsuche,1590,20101,149000
+Maximumsuche,1591,21501,149100
+Maximumsuche,1592,26100,149200
+Maximumsuche,1593,29200,149300
+Maximumsuche,1594,24700,149400
+Maximumsuche,1595,20399,149500
+Maximumsuche,1596,20699,149600
+Maximumsuche,1597,20800,149700
+Maximumsuche,1598,21199,149800
+Maximumsuche,1599,21999,149900
+Maximumsuche,1600,21400,150000
+Maximumsuche,1601,21901,150100
+Maximumsuche,1602,21899,150200
+Maximumsuche,1603,21101,150300
+Maximumsuche,1604,21699,150400
+Maximumsuche,1605,22501,150500
+Maximumsuche,1606,21899,150600
+Maximumsuche,1607,20899,150700
+Maximumsuche,1608,21500,150800
+Maximumsuche,1609,22300,150900
+Maximumsuche,1610,24700,151000
+Maximumsuche,1611,23400,151100
+Maximumsuche,1612,21900,151200
+Maximumsuche,1613,24300,151300
+Maximumsuche,1614,19500,151400
+Maximumsuche,1615,20300,151500
+Maximumsuche,1616,34300,151600
+Maximumsuche,1617,32600,151700
+Maximumsuche,1618,23001,151800
+Maximumsuche,1619,19600,151900
+Maximumsuche,1620,25500,152000
+Maximumsuche,1621,21400,152100
+Maximumsuche,1622,21700,152200
+Maximumsuche,1623,23300,152300
+Maximumsuche,1624,21800,152400
+Maximumsuche,1625,23101,152500
+Maximumsuche,1626,20901,152600
+Maximumsuche,1627,23299,152700
+Maximumsuche,1628,20600,152800
+Maximumsuche,1629,20899,152900
+Maximumsuche,1630,21501,153000
+Maximumsuche,1631,22600,153100
+Maximumsuche,1632,18900,153200
+Maximumsuche,1633,22700,153300
+Maximumsuche,1634,22500,153400
+Maximumsuche,1635,26299,153500
+Maximumsuche,1636,28400,153600
+Maximumsuche,1637,28901,153700
+Maximumsuche,1638,22599,153800
+Maximumsuche,1639,22500,153900
+Maximumsuche,1640,22499,154000
+Maximumsuche,1641,23599,154100
+Maximumsuche,1642,24301,154200
+Maximumsuche,1643,29400,154300
+Maximumsuche,1644,23700,154400
+Maximumsuche,1645,22400,154500
+Maximumsuche,1646,26000,154600
+Maximumsuche,1647,22400,154700
+Maximumsuche,1648,21001,154800
+Maximumsuche,1649,22700,154900
+Maximumsuche,1650,20901,155000
+Maximumsuche,1651,22299,155100
+Maximumsuche,1652,21400,155200
+Maximumsuche,1653,27101,155300
+Maximumsuche,1654,22201,155400
+Maximumsuche,1655,24901,155500
+Maximumsuche,1656,27200,155600
+Maximumsuche,1657,23500,155700
+Maximumsuche,1658,22700,155800
+Maximumsuche,1659,22400,155900
+Maximumsuche,1660,21101,156000
+Maximumsuche,1661,21499,156100
+Maximumsuche,1662,22501,156200
+Maximumsuche,1663,21301,156300
+Maximumsuche,1664,21599,156400
+Maximumsuche,1665,20701,156500
+Maximumsuche,1666,21401,156600
+Maximumsuche,1667,21900,156700
+Maximumsuche,1668,20900,156800
+Maximumsuche,1669,26699,156900
+Maximumsuche,1670,21199,157000
+Maximumsuche,1671,23499,157100
+Maximumsuche,1672,22200,157200
+Maximumsuche,1673,24800,157300
+Maximumsuche,1674,23600,157400
+Maximumsuche,1675,22500,157500
+Maximumsuche,1676,21301,157600
+Maximumsuche,1677,22100,157700
+Maximumsuche,1678,22400,157800
+Maximumsuche,1679,21999,157900
+Maximumsuche,1680,21300,158000
+Maximumsuche,1681,21599,158100
+Maximumsuche,1682,26899,158200
+Maximumsuche,1683,24099,158300
+Maximumsuche,1684,22800,158400
+Maximumsuche,1685,23200,158500
+Maximumsuche,1686,24200,158600
+Maximumsuche,1687,23000,158700
+Maximumsuche,1688,22399,158800
+Maximumsuche,1689,21799,158900
+Maximumsuche,1690,22500,159000
+Maximumsuche,1691,22399,159100
+Maximumsuche,1692,21699,159200
+Maximumsuche,1693,22500,159300
+Maximumsuche,1694,22300,159400
+Maximumsuche,1695,48000,159500
+Maximumsuche,1696,40201,159600
+Maximumsuche,1697,28700,159700
+Maximumsuche,1698,25901,159800
+Maximumsuche,1699,22301,159900
+Maximumsuche,1700,24499,160000
+Maximumsuche,1701,25200,160100
+Maximumsuche,1702,22399,160200
+Maximumsuche,1703,24500,160300
+Maximumsuche,1704,22400,160400
+Maximumsuche,1705,23400,160500
+Maximumsuche,1706,23400,160600
+Maximumsuche,1707,24000,160700
+Maximumsuche,1708,24501,160800
+Maximumsuche,1709,22700,160900
+Maximumsuche,1710,23599,161000
+Maximumsuche,1711,24000,161100
+Maximumsuche,1712,28300,161200
+Maximumsuche,1713,24201,161300
+Maximumsuche,1714,23099,161400
+Maximumsuche,1715,24900,161500
+Maximumsuche,1716,24701,161600
+Maximumsuche,1717,24200,161700
+Maximumsuche,1718,22300,161800
+Maximumsuche,1719,22199,161900
+Maximumsuche,1720,25900,162000
+Maximumsuche,1721,23100,162100
+Maximumsuche,1722,24599,162200
+Maximumsuche,1723,23899,162300
+Maximumsuche,1724,21801,162400
+Maximumsuche,1725,22299,162500
+Maximumsuche,1726,22300,162600
+Maximumsuche,1727,23000,162700
+Maximumsuche,1728,21901,162800
+Maximumsuche,1729,21799,162900
+Maximumsuche,1730,27099,163000
+Maximumsuche,1731,22100,163100
+Maximumsuche,1732,22700,163200
+Maximumsuche,1733,22200,163300
+Maximumsuche,1734,21300,163400
+Maximumsuche,1735,22500,163500
+Maximumsuche,1736,22899,163600
+Maximumsuche,1737,22500,163700
+Maximumsuche,1738,22399,163800
+Maximumsuche,1739,22700,163900
+Maximumsuche,1740,21900,164000
+Maximumsuche,1741,22200,164100
+Maximumsuche,1742,22499,164200
+Maximumsuche,1743,22500,164300
+Maximumsuche,1744,21600,164400
+Maximumsuche,1745,22601,164500
+Maximumsuche,1746,22299,164600
+Maximumsuche,1747,22900,164700
+Maximumsuche,1748,22499,164800
+Maximumsuche,1749,22900,164900
+Maximumsuche,1750,22000,165000
+Maximumsuche,1751,22300,165100
+Maximumsuche,1752,22401,165200
+Maximumsuche,1753,27100,165300
+Maximumsuche,1754,22501,165400
+Maximumsuche,1755,22801,165500
+Maximumsuche,1756,23401,165600
+Maximumsuche,1757,23099,165700
+Maximumsuche,1758,22199,165800
+Maximumsuche,1759,23200,165900
+Maximumsuche,1760,23200,166000
+Maximumsuche,1761,22399,166100
+Maximumsuche,1762,22000,166200
+Maximumsuche,1763,22701,166300
+Maximumsuche,1764,23001,166400
+Maximumsuche,1765,22600,166500
+Maximumsuche,1766,23400,166600
+Maximumsuche,1767,24500,166700
+Maximumsuche,1768,23301,166800
+Maximumsuche,1769,25301,166900
+Maximumsuche,1770,25000,167000
+Maximumsuche,1771,24700,167100
+Maximumsuche,1772,23300,167200
+Maximumsuche,1773,22300,167300
+Maximumsuche,1774,23199,167400
+Maximumsuche,1775,24399,167500
+Maximumsuche,1776,23901,167600
+Maximumsuche,1777,22701,167700
+Maximumsuche,1778,22899,167800
+Maximumsuche,1779,25300,167900
+Maximumsuche,1780,23901,168000
+Maximumsuche,1781,23700,168100
+Maximumsuche,1782,24700,168200
+Maximumsuche,1783,31300,168300
+Maximumsuche,1784,25000,168400
+Maximumsuche,1785,23600,168500
+Maximumsuche,1786,23599,168600
+Maximumsuche,1787,22300,168700
+Maximumsuche,1788,21800,168800
+Maximumsuche,1789,29500,168900
+Maximumsuche,1790,22099,169000
+Maximumsuche,1791,22500,169100
+Maximumsuche,1792,22101,169200
+Maximumsuche,1793,22100,169300
+Maximumsuche,1794,22201,169400
+Maximumsuche,1795,23300,169500
+Maximumsuche,1796,23599,169600
+Maximumsuche,1797,22500,169700
+Maximumsuche,1798,22700,169800
+Maximumsuche,1799,22501,169900
+Maximumsuche,1800,22500,170000
+Maximumsuche,1801,22599,170100
+Maximumsuche,1802,27200,170200
+Maximumsuche,1803,22599,170300
+Maximumsuche,1804,21699,170400
+Maximumsuche,1805,23300,170500
+Maximumsuche,1806,23399,170600
+Maximumsuche,1807,23599,170700
+Maximumsuche,1808,23200,170800
+Maximumsuche,1809,22299,170900
+Maximumsuche,1810,22400,171000
+Maximumsuche,1811,22700,171100
+Maximumsuche,1812,23601,171200
+Maximumsuche,1813,24200,171300
+Maximumsuche,1814,22701,171400
+Maximumsuche,1815,23800,171500
+Maximumsuche,1816,23100,171600
+Maximumsuche,1817,23001,171700
+Maximumsuche,1818,112300,171800
+Maximumsuche,1819,58100,171900
+Maximumsuche,1820,28001,172000
+Maximumsuche,1821,27299,172100
+Maximumsuche,1822,25399,172200
+Maximumsuche,1823,28301,172300
+Maximumsuche,1824,22000,172400
+Maximumsuche,1825,24899,172500
+Maximumsuche,1826,23300,172600
+Maximumsuche,1827,23301,172700
+Maximumsuche,1828,24001,172800
+Maximumsuche,1829,24400,172900
+Maximumsuche,1830,25000,173000
+Maximumsuche,1831,24500,173100
+Maximumsuche,1832,24499,173200
+Maximumsuche,1833,24600,173300
+Maximumsuche,1834,23901,173400
+Maximumsuche,1835,24500,173500
+Maximumsuche,1836,23099,173600
+Maximumsuche,1837,26600,173700
+Maximumsuche,1838,28200,173800
+Maximumsuche,1839,23599,173900
+Maximumsuche,1840,23600,174000
+Maximumsuche,1841,28400,174100
+Maximumsuche,1842,25200,174200
+Maximumsuche,1843,24400,174300
+Maximumsuche,1844,29001,174400
+Maximumsuche,1845,22900,174500
+Maximumsuche,1846,24300,174600
+Maximumsuche,1847,24400,174700
+Maximumsuche,1848,23101,174800
+Maximumsuche,1849,23300,174900
+Maximumsuche,1850,24401,175000
+Maximumsuche,1851,23000,175100
+Maximumsuche,1852,23899,175200
+Maximumsuche,1853,23301,175300
+Maximumsuche,1854,23399,175400
+Maximumsuche,1855,23099,175500
+Maximumsuche,1856,23099,175600
+Maximumsuche,1857,26000,175700
+Maximumsuche,1858,23500,175800
+Maximumsuche,1859,24199,175900
+Maximumsuche,1860,24501,176000
+Maximumsuche,1861,23701,176100
+Maximumsuche,1862,23400,176200
+Maximumsuche,1863,23700,176300
+Maximumsuche,1864,24499,176400
+Maximumsuche,1865,23200,176500
+Maximumsuche,1866,23000,176600
+Maximumsuche,1867,26300,176700
+Maximumsuche,1868,26401,176800
+Maximumsuche,1869,26199,176900
+Maximumsuche,1870,23699,177000
+Maximumsuche,1871,28800,177100
+Maximumsuche,1872,25000,177200
+Maximumsuche,1873,24500,177300
+Maximumsuche,1874,27700,177400
+Maximumsuche,1875,24100,177500
+Maximumsuche,1876,25400,177600
+Maximumsuche,1877,30400,177700
+Maximumsuche,1878,24899,177800
+Maximumsuche,1879,24201,177900
+Maximumsuche,1880,29100,178000
+Maximumsuche,1881,23800,178100
+Maximumsuche,1882,27901,178200
+Maximumsuche,1883,28800,178300
+Maximumsuche,1884,23699,178400
+Maximumsuche,1885,24900,178500
+Maximumsuche,1886,28201,178600
+Maximumsuche,1887,24001,178700
+Maximumsuche,1888,24200,178800
+Maximumsuche,1889,28500,178900
+Maximumsuche,1890,23800,179000
+Maximumsuche,1891,23600,179100
+Maximumsuche,1892,24000,179200
+Maximumsuche,1893,23800,179300
+Maximumsuche,1894,24500,179400
+Maximumsuche,1895,25001,179500
+Maximumsuche,1896,24401,179600
+Maximumsuche,1897,26700,179700
+Maximumsuche,1898,30400,179800
+Maximumsuche,1899,24700,179900
+Maximumsuche,1900,25000,180000
+Maximumsuche,1901,28500,180100
+Maximumsuche,1902,26601,180200
+Maximumsuche,1903,27100,180300
+Maximumsuche,1904,28700,180400
+Maximumsuche,1905,32100,180500
+Maximumsuche,1906,25800,180600
+Maximumsuche,1907,26099,180700
+Maximumsuche,1908,25101,180800
+Maximumsuche,1909,25200,180900
+Maximumsuche,1910,24399,181000
+Maximumsuche,1911,25199,181100
+Maximumsuche,1912,23501,181200
+Maximumsuche,1913,23999,181300
+Maximumsuche,1914,25800,181400
+Maximumsuche,1915,25200,181500
+Maximumsuche,1916,25399,181600
+Maximumsuche,1917,25400,181700
+Maximumsuche,1918,24101,181800
+Maximumsuche,1919,23900,181900
+Maximumsuche,1920,24900,182000
+Maximumsuche,1921,23899,182100
+Maximumsuche,1922,24500,182200
+Maximumsuche,1923,23801,182300
+Maximumsuche,1924,23299,182400
+Maximumsuche,1925,23800,182500
+Maximumsuche,1926,57200,182600
+Maximumsuche,1927,33700,182700
+Maximumsuche,1928,36099,182800
+Maximumsuche,1929,27500,182900
+Maximumsuche,1930,33500,183000
+Maximumsuche,1931,28100,183100
+Maximumsuche,1932,26900,183200
+Maximumsuche,1933,25099,183300
+Maximumsuche,1934,25700,183400
+Maximumsuche,1935,30700,183500
+Maximumsuche,1936,27899,183600
+Maximumsuche,1937,27000,183700
+Maximumsuche,1938,26599,183800
+Maximumsuche,1939,27399,183900
+Maximumsuche,1940,29500,184000
+Maximumsuche,1941,24199,184100
+Maximumsuche,1942,23999,184200
+Maximumsuche,1943,30100,184300
+Maximumsuche,1944,25401,184400
+Maximumsuche,1945,26300,184500
+Maximumsuche,1946,30500,184600
+Maximumsuche,1947,25300,184700
+Maximumsuche,1948,25501,184800
+Maximumsuche,1949,25000,184900
+Maximumsuche,1950,26001,185000
+Maximumsuche,1951,25400,185100
+Maximumsuche,1952,25901,185200
+Maximumsuche,1953,27300,185300
+Maximumsuche,1954,25599,185400
+Maximumsuche,1955,24600,185500
+Maximumsuche,1956,24400,185600
+Maximumsuche,1957,24900,185700
+Maximumsuche,1958,24600,185800
+Maximumsuche,1959,24799,185900
+Maximumsuche,1960,24700,186000
+Maximumsuche,1961,25600,186100
+Maximumsuche,1962,26001,186200
+Maximumsuche,1963,29500,186300
+Maximumsuche,1964,24901,186400
+Maximumsuche,1965,25000,186500
+Maximumsuche,1966,30500,186600
+Maximumsuche,1967,25500,186700
+Maximumsuche,1968,24700,186800
+Maximumsuche,1969,25400,186900
+Maximumsuche,1970,24899,187000
+Maximumsuche,1971,25199,187100
+Maximumsuche,1972,24200,187200
+Maximumsuche,1973,24999,187300
+Maximumsuche,1974,24699,187400
+Maximumsuche,1975,25900,187500
+Maximumsuche,1976,25800,187600
+Maximumsuche,1977,26700,187700
+Maximumsuche,1978,25401,187800
+Maximumsuche,1979,25401,187900
+Maximumsuche,1980,25700,188000
+Maximumsuche,1981,27600,188100
+Maximumsuche,1982,26900,188200
+Maximumsuche,1983,30700,188300
+Maximumsuche,1984,26400,188400
+Maximumsuche,1985,25700,188500
+Maximumsuche,1986,24999,188600
+Maximumsuche,1987,25799,188700
+Maximumsuche,1988,26301,188800
+Maximumsuche,1989,23801,188900
+Maximumsuche,1990,26100,189000
+Maximumsuche,1991,25700,189100
+Maximumsuche,1992,167200,189200
+Maximumsuche,1993,25300,189300
+Maximumsuche,1994,30200,189400
+Maximumsuche,1995,28100,189500
+Maximumsuche,1996,25401,189600
+Maximumsuche,1997,25600,189700
+Maximumsuche,1998,25900,189800
+Maximumsuche,1999,25399,189900
+Maximumsuche,2000,24600,190000
+Maximumsuche,2001,25899,190100
+Maximumsuche,2002,26300,190200
+Maximumsuche,2003,25200,190300
+Maximumsuche,2004,26001,190400
+Maximumsuche,2005,31500,190500
+Maximumsuche,2006,26099,190600
+Maximumsuche,2007,25599,190700
+Maximumsuche,2008,25800,190800
+Maximumsuche,2009,29400,190900
+Maximumsuche,2010,32500,191000
+Maximumsuche,2011,28401,191100
+Maximumsuche,2012,33500,191200
+Maximumsuche,2013,26200,191300
+Maximumsuche,2014,26000,191400
+Maximumsuche,2015,25300,191500
+Maximumsuche,2016,24800,191600
+Maximumsuche,2017,24901,191700
+Maximumsuche,2018,29400,191800
+Maximumsuche,2019,25801,191900
+Maximumsuche,2020,25900,192000
+Maximumsuche,2021,32100,192100
+Maximumsuche,2022,35800,192200
+Maximumsuche,2023,80199,192300
+Maximumsuche,2024,28700,192400
+Maximumsuche,2025,27000,192500
+Maximumsuche,2026,30200,192600
+Maximumsuche,2027,29400,192700
+Maximumsuche,2028,35399,192800
+Maximumsuche,2029,39100,192900
+Maximumsuche,2030,26900,193000
+Maximumsuche,2031,25800,193100
+Maximumsuche,2032,26400,193200
+Maximumsuche,2033,26900,193300
+Maximumsuche,2034,26701,193400
+Maximumsuche,2035,25599,193500
+Maximumsuche,2036,27400,193600
+Maximumsuche,2037,26900,193700
+Maximumsuche,2038,25400,193800
+Maximumsuche,2039,25500,193900
+Maximumsuche,2040,24999,194000
+Maximumsuche,2041,24999,194100
+Maximumsuche,2042,26401,194200
+Maximumsuche,2043,25701,194300
+Maximumsuche,2044,25500,194400
+Maximumsuche,2045,25199,194500
+Maximumsuche,2046,25399,194600
+Maximumsuche,2047,25601,194700
+Maximumsuche,2048,25400,194800
+Maximumsuche,2049,24599,194900
+Maximumsuche,2050,26200,195000
+Maximumsuche,2051,25300,195100
+Maximumsuche,2052,25699,195200
+Maximumsuche,2053,27499,195300
+Maximumsuche,2054,34000,195400
+Maximumsuche,2055,27901,195500
+Maximumsuche,2056,29000,195600
+Maximumsuche,2057,30600,195700
+Maximumsuche,2058,25101,195800
+Maximumsuche,2059,26600,195900
+Maximumsuche,2060,26599,196000
+Maximumsuche,2061,27101,196100
+Maximumsuche,2062,25500,196200
+Maximumsuche,2063,25801,196300
+Maximumsuche,2064,29501,196400
+Maximumsuche,2065,25300,196500
+Maximumsuche,2066,25900,196600
+Maximumsuche,2067,25600,196700
+Maximumsuche,2068,30800,196800
+Maximumsuche,2069,26001,196900
+Maximumsuche,2070,25401,197000
+Maximumsuche,2071,30900,197100
+Maximumsuche,2072,25801,197200
+Maximumsuche,2073,25500,197300
+Maximumsuche,2074,26100,197400
+Maximumsuche,2075,25900,197500
+Maximumsuche,2076,25999,197600
+Maximumsuche,2077,27200,197700
+Maximumsuche,2078,25499,197800
+Maximumsuche,2079,26100,197900
+Maximumsuche,2080,25800,198000
+Maximumsuche,2081,25900,198100
+Maximumsuche,2082,26400,198200
+Maximumsuche,2083,25601,198300
+Maximumsuche,2084,26400,198400
+Maximumsuche,2085,26700,198500
+Maximumsuche,2086,29099,198600
+Maximumsuche,2087,25599,198700
+Maximumsuche,2088,26401,198800
+Maximumsuche,2089,25799,198900
+Maximumsuche,2090,25599,199000
+Maximumsuche,2091,30399,199100
+Maximumsuche,2092,26099,199200
+Maximumsuche,2093,25900,199300
+Maximumsuche,2094,26401,199400
+Maximumsuche,2095,25499,199500
+Maximumsuche,2096,26501,199600
+Maximumsuche,2097,26200,199700
+Maximumsuche,2098,26400,199800
+Maximumsuche,2099,24700,199900
+Dichtestes Punktepaar,2100,400,2
+Dichtestes Punktepaar,2101,100,3
+Dichtestes Punktepaar,2102,100,4
+Dichtestes Punktepaar,2103,200,5
+Dichtestes Punktepaar,2104,200,6
+Dichtestes Punktepaar,2105,200,7
+Dichtestes Punktepaar,2106,300,8
+Dichtestes Punktepaar,2107,300,9
+Dichtestes Punktepaar,2108,300,10
+Dichtestes Punktepaar,2109,300,11
+Dichtestes Punktepaar,2110,500,12
+Dichtestes Punktepaar,2111,500,13
+Dichtestes Punktepaar,2112,600,14
+Dichtestes Punktepaar,2113,700,15
+Dichtestes Punktepaar,2114,900,16
+Dichtestes Punktepaar,2115,900,17
+Dichtestes Punktepaar,2116,1000,18
+Dichtestes Punktepaar,2117,1200,19
+Dichtestes Punktepaar,2118,1400,20
+Dichtestes Punktepaar,2119,1400,21
+Dichtestes Punktepaar,2120,1500,22
+Dichtestes Punktepaar,2121,1600,23
+Dichtestes Punktepaar,2122,1801,24
+Dichtestes Punktepaar,2123,1900,25
+Dichtestes Punktepaar,2124,2000,26
+Dichtestes Punktepaar,2125,2201,27
+Dichtestes Punktepaar,2126,2300,28
+Dichtestes Punktepaar,2127,2501,29
+Dichtestes Punktepaar,2128,2700,30
+Dichtestes Punktepaar,2129,2900,31
+Dichtestes Punktepaar,2130,3099,32
+Dichtestes Punktepaar,2131,3200,33
+Dichtestes Punktepaar,2132,3501,34
+Dichtestes Punktepaar,2133,11400,35
+Dichtestes Punktepaar,2134,3899,36
+Dichtestes Punktepaar,2135,4100,37
+Dichtestes Punktepaar,2136,4301,38
+Dichtestes Punktepaar,2137,4599,39
+Dichtestes Punktepaar,2138,4900,40
+Dichtestes Punktepaar,2139,5000,41
+Dichtestes Punktepaar,2140,5301,42
+Dichtestes Punktepaar,2141,5500,43
+Dichtestes Punktepaar,2142,5799,44
+Dichtestes Punktepaar,2143,6099,45
+Dichtestes Punktepaar,2144,6400,46
+Dichtestes Punktepaar,2145,6600,47
+Dichtestes Punktepaar,2146,7001,48
+Dichtestes Punktepaar,2147,7301,49
+Dichtestes Punktepaar,2148,7500,50
+Dichtestes Punktepaar,2149,7700,51
+Dichtestes Punktepaar,2150,8200,52
+Dichtestes Punktepaar,2151,8400,53
+Dichtestes Punktepaar,2152,8800,54
+Dichtestes Punktepaar,2153,9000,55
+Dichtestes Punktepaar,2154,9400,56
+Dichtestes Punktepaar,2155,9800,57
+Dichtestes Punktepaar,2156,10100,58
+Dichtestes Punktepaar,2157,10499,59
+Dichtestes Punktepaar,2158,10800,60
+Dichtestes Punktepaar,2159,11200,61
+Dichtestes Punktepaar,2160,11501,62
+Dichtestes Punktepaar,2161,11899,63
+Dichtestes Punktepaar,2162,12300,64
+Dichtestes Punktepaar,2163,17899,65
+Dichtestes Punktepaar,2164,13000,66
+Dichtestes Punktepaar,2165,13500,67
+Dichtestes Punktepaar,2166,13800,68
+Dichtestes Punktepaar,2167,14300,69
+Dichtestes Punktepaar,2168,14800,70
+Dichtestes Punktepaar,2169,15200,71
+Dichtestes Punktepaar,2170,15600,72
+Dichtestes Punktepaar,2171,16000,73
+Dichtestes Punktepaar,2172,16501,74
+Dichtestes Punktepaar,2173,16900,75
+Dichtestes Punktepaar,2174,17400,76
+Dichtestes Punktepaar,2175,17800,77
+Dichtestes Punktepaar,2176,18300,78
+Dichtestes Punktepaar,2177,18700,79
+Dichtestes Punktepaar,2178,19301,80
+Dichtestes Punktepaar,2179,19699,81
+Dichtestes Punktepaar,2180,20200,82
+Dichtestes Punktepaar,2181,24199,83
+Dichtestes Punktepaar,2182,21099,84
+Dichtestes Punktepaar,2183,21699,85
+Dichtestes Punktepaar,2184,22199,86
+Dichtestes Punktepaar,2185,22699,87
+Dichtestes Punktepaar,2186,23299,88
+Dichtestes Punktepaar,2187,23799,89
+Dichtestes Punktepaar,2188,24299,90
+Dichtestes Punktepaar,2189,24900,91
+Dichtestes Punktepaar,2190,25500,92
+Dichtestes Punktepaar,2191,26100,93
+Dichtestes Punktepaar,2192,26801,94
+Dichtestes Punktepaar,2193,27100,95
+Dichtestes Punktepaar,2194,30900,96
+Dichtestes Punktepaar,2195,28300,97
+Dichtestes Punktepaar,2196,28900,98
+Dichtestes Punktepaar,2197,29500,99
+Dichtestes Punktepaar,2198,30100,100
+Dichtestes Punktepaar,2199,126201,200
+Dichtestes Punktepaar,2200,275300,300
+Dichtestes Punktepaar,2201,505500,400
+Dichtestes Punktepaar,2202,778000,500
+Dichtestes Punktepaar,2203,1100600,600
+Dichtestes Punktepaar,2204,1497500,700
+Dichtestes Punktepaar,2205,1952501,800
+Dichtestes Punktepaar,2206,2473900,900
+Dichtestes Punktepaar,2207,3052600,1000
+Dichtestes Punktepaar,2208,3693400,1100
+Dichtestes Punktepaar,2209,7978600,1600
+Dichtestes Punktepaar,2210,13776999,2100
+Dichtestes Punktepaar,2211,20969901,2600
+Dichtestes Punktepaar,2212,29267300,3100
+Dichtestes Punktepaar,2213,39219601,3600
+Dichtestes Punktepaar,2214,50952599,4100
+Dichtestes Punktepaar,2215,64303001,4600
+Dichtestes Punktepaar,2216,78120101,5100
+Dichtestes Punktepaar,2217,96059700,5600
+Dichtestes Punktepaar,2218,112209700,6100
+Dichtestes Punktepaar,2219,152519100,7100
+Dichtestes Punktepaar,2220,198837000,8100
+Dichtestes Punktepaar,2221,251490801,9100
+Dichtestes Punktepaar,2222,307428600,10100
+Dichtestes Punktepaar,2223,374048699,11100
+Dichtestes Punktepaar,2224,448923000,12100
+Dichtestes Punktepaar,2225,528618800,13100
+Dichtestes Punktepaar,2226,606118900,14100
+Dichtestes Punktepaar,2227,702142301,15100
+Dichtestes Punktepaar,2228,800616600,16100
+Teilsummen - Negativ,2229,1500,1
+Teilsummen - Negativ,2230,100,1
+Teilsummen - Negativ,2231,100,1
+Teilsummen - Negativ,2232,100,1
+Teilsummen - Negativ,2233,0,1
+Teilsummen - Negativ,2234,100,1
+Teilsummen - Negativ,2235,100,1
+Teilsummen - Negativ,2236,100,1
+Teilsummen - Negativ,2237,100,1
+Teilsummen - Negativ,2238,200,1
+Teilsummen - Negativ,2239,100,2
+Teilsummen - Negativ,2240,0,2
+Teilsummen - Negativ,2241,0,2
+Teilsummen - Negativ,2242,0,2
+Teilsummen - Negativ,2243,0,2
+Teilsummen - Negativ,2244,100,2
+Teilsummen - Negativ,2245,200,2
+Teilsummen - Negativ,2246,0,2
+Teilsummen - Negativ,2247,0,2
+Teilsummen - Negativ,2248,0,2
+Teilsummen - Negativ,2249,200,3
+Teilsummen - Negativ,2250,200,3
+Teilsummen - Negativ,2251,100,3
+Teilsummen - Negativ,2252,100,3
+Teilsummen - Negativ,2253,200,3
+Teilsummen - Negativ,2254,200,3
+Teilsummen - Negativ,2255,100,3
+Teilsummen - Negativ,2256,100,3
+Teilsummen - Negativ,2257,100,3
+Teilsummen - Negativ,2258,500,3
+Teilsummen - Negativ,2259,499,4
+Teilsummen - Positiv,2260,300,4
+Teilsummen - Negativ,2261,500,4
+Teilsummen - Negativ,2262,200,4
+Teilsummen - Negativ,2263,200,4
+Teilsummen - Negativ,2264,200,4
+Teilsummen - Negativ,2265,200,4
+Teilsummen - Negativ,2266,200,4
+Teilsummen - Negativ,2267,200,4
+Teilsummen - Negativ,2268,199,4
+Teilsummen - Negativ,2269,900,5
+Teilsummen - Negativ,2270,500,5
+Teilsummen - Negativ,2271,400,5
+Teilsummen - Negativ,2272,400,5
+Teilsummen - Negativ,2273,400,5
+Teilsummen - Negativ,2274,300,5
+Teilsummen - Negativ,2275,400,5
+Teilsummen - Negativ,2276,400,5
+Teilsummen - Negativ,2277,400,5
+Teilsummen - Negativ,2278,300,5
+Teilsummen - Negativ,2279,1700,6
+Teilsummen - Negativ,2280,1000,6
+Teilsummen - Negativ,2281,900,6
+Teilsummen - Negativ,2282,800,6
+Teilsummen - Negativ,2283,700,6
+Teilsummen - Positiv,2284,400,6
+Teilsummen - Negativ,2285,800,6
+Teilsummen - Negativ,2286,700,6
+Teilsummen - Negativ,2287,700,6
+Teilsummen - Negativ,2288,701,6
+Teilsummen - Negativ,2289,3700,7
+Teilsummen - Negativ,2290,2200,7
+Teilsummen - Negativ,2291,1900,7
+Teilsummen - Positiv,2292,1300,7
+Teilsummen - Negativ,2293,1600,7
+Teilsummen - Negativ,2294,1699,7
+Teilsummen - Negativ,2295,1600,7
+Teilsummen - Negativ,2296,1500,7
+Teilsummen - Negativ,2297,1400,7
+Teilsummen - Negativ,2298,1400,7
+Teilsummen - Negativ,2299,7900,8
+Teilsummen - Positiv,2230,1400,8
+Teilsummen - Negativ,2231,4500,8
+Teilsummen - Negativ,2232,3900,8
+Teilsummen - Negativ,2233,3600,8
+Teilsummen - Negativ,2234,3200,8
+Teilsummen - Negativ,2235,3001,8
+Teilsummen - Negativ,2236,3000,8
+Teilsummen - Positiv,2237,5300,8
+Teilsummen - Negativ,2238,6099,8
+Teilsummen - Positiv,2239,14000,9
+Teilsummen - Positiv,2240,2801,9
+Teilsummen - Negativ,2241,9000,9
+Teilsummen - Negativ,2242,8100,9
+Teilsummen - Negativ,2243,7900,9
+Teilsummen - Positiv,2244,2500,9
+Teilsummen - Positiv,2245,2200,9
+Teilsummen - Positiv,2246,3000,9
+Teilsummen - Positiv,2247,8101,9
+Teilsummen - Negativ,2248,9000,9
+Teilsummen - Positiv,2249,37700,10
+Teilsummen - Positiv,2250,7900,10
+Teilsummen - Negativ,2251,24400,10
+Teilsummen - Negativ,2252,23200,10
+Teilsummen - Negativ,2253,22600,10
+Teilsummen - Negativ,2254,22500,10
+Teilsummen - Negativ,2255,21799,10
+Teilsummen - Negativ,2256,21599,10
+Teilsummen - Negativ,2257,33600,10
+Teilsummen - Negativ,2258,23900,10
+Teilsummen - Positiv,2259,68800,11
+Teilsummen - Negativ,2260,71001,11
+Teilsummen - Negativ,2261,61900,11
+Teilsummen - Positiv,2262,14600,11
+Teilsummen - Positiv,2263,37200,11
+Teilsummen - Positiv,2264,47001,11
+Teilsummen - Positiv,2265,10300,11
+Teilsummen - Positiv,2266,9500,11
+Teilsummen - Positiv,2267,18500,11
+Teilsummen - Positiv,2268,8500,11
+Teilsummen - Positiv,2269,21399,12
+Teilsummen - Positiv,2270,139500,12
+Teilsummen - Positiv,2271,31500,12
+Teilsummen - Positiv,2272,28000,12
+Teilsummen - Negativ,2273,133801,12
+Teilsummen - Negativ,2274,136300,12
+Teilsummen - Negativ,2275,146200,12
+Teilsummen - Negativ,2276,144201,12
+Teilsummen - Negativ,2277,143701,12
+Teilsummen - Positiv,2278,49499,12
+Teilsummen - Negativ,2279,298299,13
+Teilsummen - Positiv,2280,312299,13
+Teilsummen - Positiv,2281,211100,13
+Teilsummen - Negativ,2282,303700,13
+Teilsummen - Negativ,2283,296500,13
+Teilsummen - Negativ,2284,298000,13
+Teilsummen - Negativ,2285,321700,13
+Teilsummen - Negativ,2286,298500,13
+Teilsummen - Positiv,2287,33499,13
+Teilsummen - Negativ,2288,302400,13
+Teilsummen - Negativ,2289,632600,14
+Teilsummen - Negativ,2290,612400,14
+Teilsummen - Positiv,2291,75900,14
+Teilsummen - Negativ,2292,609000,14
+Teilsummen - Negativ,2293,605000,14
+Teilsummen - Positiv,2294,388701,14
+Teilsummen - Positiv,2295,73701,14
+Teilsummen - Negativ,2296,597400,14
+Teilsummen - Negativ,2297,621099,14
+Teilsummen - Positiv,2298,483400,14
+Teilsummen - Negativ,2299,1506901,15
+Teilsummen - Positiv,2300,1337900,15
+Teilsummen - Negativ,2301,1465201,15
+Teilsummen - Negativ,2302,1357899,15
+Teilsummen - Positiv,2303,39800,15
+Teilsummen - Positiv,2304,155701,15
+Teilsummen - Negativ,2305,1304601,15
+Teilsummen - Positiv,2306,188001,15
+Teilsummen - Positiv,2307,635101,15
+Teilsummen - Positiv,2308,209199,15
+Teilsummen - Positiv,2309,54599,16
+Teilsummen - Negativ,2310,2601400,16
+Teilsummen - Negativ,2311,2774699,16
+Teilsummen - Positiv,2312,2520799,16
+Teilsummen - Positiv,2313,314201,16
+Teilsummen - Negativ,2314,3112799,16
+Teilsummen - Negativ,2315,2681501,16
+Teilsummen - Negativ,2316,2637299,16
+Teilsummen - Negativ,2317,2628901,16
+Teilsummen - Positiv,2318,1753700,16
+Teilsummen - Negativ,2319,5815800,17
+Teilsummen - Positiv,2320,552100,17
+Teilsummen - Positiv,2321,110200,17
+Teilsummen - Negativ,2322,5629500,17
+Teilsummen - Negativ,2323,5292800,17
+Teilsummen - Negativ,2324,5525900,17
+Teilsummen - Negativ,2325,5352400,17
+Teilsummen - Positiv,2326,1311499,17
+Teilsummen - Negativ,2327,5468000,17
+Teilsummen - Negativ,2328,5588500,17
+Teilsummen - Negativ,2329,10834501,18
+Teilsummen - Negativ,2330,10790700,18
+Teilsummen - Negativ,2331,10995700,18
+Teilsummen - Positiv,2332,5009900,18
+Teilsummen - Negativ,2333,10983500,18
+Teilsummen - Positiv,2334,232201,18
+Teilsummen - Positiv,2335,1345800,18
+Teilsummen - Negativ,2336,11071000,18
+Teilsummen - Negativ,2337,10737200,18
+Teilsummen - Negativ,2338,10958700,18
+Teilsummen - Positiv,2339,839800,19
+Teilsummen - Negativ,2340,21935899,19
+Teilsummen - Negativ,2341,21813000,19
+Teilsummen - Positiv,2342,1987600,19
+Teilsummen - Negativ,2343,22005900,19
+Teilsummen - Negativ,2344,21783800,19
+Teilsummen - Negativ,2345,21788800,19
+Teilsummen - Positiv,2346,7998100,19
+Teilsummen - Negativ,2347,23386200,19
+Teilsummen - Positiv,2348,11148901,19
+Teilsummen - Positiv,2349,1486800,20
+Teilsummen - Positiv,2350,631200,20
+Teilsummen - Positiv,2351,9913200,20
+Teilsummen - Positiv,2352,1903100,20
+Teilsummen - Negativ,2353,44606900,20
+Teilsummen - Negativ,2354,44565200,20
+Teilsummen - Negativ,2355,43997201,20
+Teilsummen - Negativ,2356,43923600,20
+Teilsummen - Positiv,2357,25611699,20
+Teilsummen - Positiv,2358,22272200,20
+Teilsummen - Negativ,2359,92017200,21
+Teilsummen - Positiv,2360,9355900,21
+Teilsummen - Positiv,2361,1451600,21
+Teilsummen - Positiv,2362,16753099,21
+Teilsummen - Positiv,2363,5667801,21
+Teilsummen - Positiv,2364,19835099,21
+Teilsummen - Positiv,2365,20267100,21
+Teilsummen - Negativ,2366,93520400,21
+Teilsummen - Negativ,2367,92907700,21
+Teilsummen - Positiv,2368,7320700,21
+Teilsummen - Positiv,2369,41079300,22
+Teilsummen - Positiv,2370,91396600,22
+Teilsummen - Negativ,2371,188357300,22
+Teilsummen - Positiv,2372,946501,22
+Teilsummen - Negativ,2373,187565700,22
+Teilsummen - Positiv,2374,2036400,22
+Teilsummen - Positiv,2375,45620200,22
+Teilsummen - Positiv,2376,46747701,22
+Teilsummen - Positiv,2377,94041100,22
+Teilsummen - Negativ,2378,189173000,22
+Teilsummen - Positiv,2379,6032300,23
+Teilsummen - Positiv,2380,271292900,23
+Teilsummen - Negativ,2381,390222800,23
+Teilsummen - Positiv,2382,14140100,23
+Teilsummen - Negativ,2383,392868799,23
+Teilsummen - Positiv,2384,296927300,23
+Teilsummen - Positiv,2385,28459999,23
+Teilsummen - Negativ,2386,382605901,23
+Teilsummen - Positiv,2387,22002800,23
+Teilsummen - Positiv,2388,1287800,23
+Teilsummen - Positiv,2389,375790900,24
+Teilsummen - Positiv,2390,193695699,24
+Teilsummen - Negativ,2391,796241300,24
+Teilsummen - Negativ,2392,820115499,24
+Teilsummen - Positiv,2393,71895601,24
+Teilsummen - Positiv,2394,37928999,24
+Teilsummen - Positiv,2395,5955801,24
+Teilsummen - Negativ,2396,810147300,24
+Teilsummen - Negativ,2397,805695800,24
+Teilsummen - Negativ,2398,772546401,24
+Teilsummen - Negativ,2399,1580729901,25
+Teilsummen - Negativ,2400,1591576100,25
+Teilsummen - Negativ,2401,1569293400,25
+Teilsummen - Positiv,2402,35715300,25
+Teilsummen - Positiv,2403,1415699,25
+Teilsummen - Negativ,2404,1549088401,25
+Teilsummen - Negativ,2405,1567590600,25
+Teilsummen - Positiv,2406,188651400,25
+Teilsummen - Positiv,2407,7951600,25
+Teilsummen - Positiv,2408,1074824900,25
+Teilsummen - Negativ,2409,3165810301,26
+Teilsummen - Positiv,2410,731020799,26
+Teilsummen - Positiv,2411,586664201,26
+Teilsummen - Positiv,2412,183965301,26
+Teilsummen - Positiv,2413,21390400,26
+Teilsummen - Negativ,2414,3160438000,26
+Teilsummen - Positiv,2415,24184300,26
+Teilsummen - Negativ,2416,3139490400,26
+Teilsummen - Positiv,2417,10785200,26
+Teilsummen - Positiv,2418,535883400,26
+Teilsummen - Positiv,2419,6321669400,27
+Teilsummen - Negativ,2420,6391909700,27
+Teilsummen - Positiv,2421,50113000,27
+Teilsummen - Positiv,2422,11569300,27
+Teilsummen - Positiv,2423,196695100,27
+Teilsummen - Negativ,2424,6572925600,27
+Teilsummen - Positiv,2425,355906801,27
+Teilsummen - Positiv,2426,3175700,27
+Teilsummen - Positiv,2427,2428447100,27
+Teilsummen - Positiv,2428,37605100,27
+Teilsummen - Negativ,2429,12838343800,28
+Teilsummen - Negativ,2430,13051105499,28
+Teilsummen - Positiv,2431,101667300,28
+Teilsummen - Positiv,2432,90325600,28
+Teilsummen - Negativ,2433,13186736100,28
+Teilsummen - Positiv,2434,27703200,28
+Teilsummen - Negativ,2435,12919006801,28
+Teilsummen - Negativ,2436,12815581199,28
+Teilsummen - Negativ,2437,12670854501,28
+Teilsummen - Positiv,2438,391212601,28
+Teilsummen - Positiv,2439,736844301,29
+Teilsummen - Positiv,2440,1438555200,29
+Teilsummen - Negativ,2441,25656417300,29
+Teilsummen - Positiv,2442,738633800,29
+Teilsummen - Negativ,2443,25312736901,29
+Teilsummen - Negativ,2444,25306705100,29
+Teilsummen - Negativ,2445,25282912501,29
+Teilsummen - Positiv,2446,15372500,29
+Teilsummen - Negativ,2447,25435379900,29
+Teilsummen - Negativ,2448,25572143900,29
+Teilsummen - Negativ,2449,51135031301,30
+Teilsummen - Positiv,2450,1378637800,30
+Teilsummen - Negativ,2451,51168848100,30
+Teilsummen - Negativ,2452,51375376501,30
+Teilsummen - Positiv,2453,5706400,30
+Teilsummen - Negativ,2454,51289056199,30
+Teilsummen - Positiv,2455,796910700,30
+Teilsummen - Positiv,2456,48795025100,30
+Teilsummen - Positiv,2457,776859399,30
+Teilsummen - Positiv,2458,706978500,30
+Teilsummen - Positiv,2459,13414501,31
+Teilsummen - Negativ,2460,108869687601,31
+Teilsummen - Negativ,2461,107820725600,31
+Teilsummen - Negativ,2462,165532285300,31
+Teilsummen - Negativ,2463,198282117401,31
+Teilsummen - Positiv,2464,71371735201,31
+Teilsummen - Negativ,2465,149428284499,31
+Teilsummen - Positiv,2466,3314605999,31
+Teilsummen - Negativ,2467,177370966000,31
+Teilsummen - Positiv,2468,11593144600,31
+Teilsummen - Negativ,2469,200111430199,32
+Teilsummen - Negativ,2470,192964374801,32
+Teilsummen - Negativ,2471,111211874900,32
